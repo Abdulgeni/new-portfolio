@@ -1,0 +1,496 @@
+@import "tailwindcss";
+
+/*
+ * Registering the palette colors lets the browser animate them,
+ * so every gradient, border and shadow crossfades when the palette changes.
+ */
+@property --bg { syntax: "<color>"; inherits: true; initial-value: #0a1020; }
+@property --surface { syntax: "<color>"; inherits: true; initial-value: #111a30; }
+@property --surface-strong { syntax: "<color>"; inherits: true; initial-value: #172342; }
+@property --fg { syntax: "<color>"; inherits: true; initial-value: #f3efe6; }
+@property --muted { syntax: "<color>"; inherits: true; initial-value: #a3acc2; }
+@property --accent { syntax: "<color>"; inherits: true; initial-value: #e0b25a; }
+@property --accent-contrast { syntax: "<color>"; inherits: true; initial-value: #1a1305; }
+@property --line { syntax: "<color>"; inherits: true; initial-value: rgba(255, 255, 255, 0.1); }
+@property --glow-a { syntax: "<color>"; inherits: true; initial-value: #e0b25a; }
+@property --glow-b { syntax: "<color>"; inherits: true; initial-value: #4f5bd5; }
+@property --danger { syntax: "<color>"; inherits: true; initial-value: #fca5a5; }
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-line: var(--line);
+  --color-danger: var(--danger);
+
+  --font-display: var(--stack-display);
+  --font-sans: var(--stack-sans);
+  --font-mono: var(--stack-mono);
+}
+
+/*
+ * The font stacks live in plain variables so each language can swap them.
+ * (A theme variable declared "inline" is copied into every utility, so it cannot be overridden.)
+ * Arabic and Amharic put their own script first; Latin letters fall through to the usual fonts.
+ */
+:root {
+  --stack-display: var(--font-cormorant, "Cormorant Garamond"), var(--font-cormorant-ext, "Cormorant Garamond"), Georgia, "Times New Roman", serif;
+  --stack-sans: var(--font-jakarta, "Plus Jakarta Sans"), var(--font-jakarta-ext, "Plus Jakarta Sans"), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --stack-mono: var(--font-jetbrains, "JetBrains Mono"), var(--font-jetbrains-ext, "JetBrains Mono"), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html[lang="ar"] {
+  --stack-display: var(--font-amiri, "Amiri"), var(--font-cormorant, "Cormorant Garamond"), Georgia, "Times New Roman", serif;
+  --stack-sans: var(--font-noto-arabic, "Noto Sans Arabic"), var(--font-jakarta, "Plus Jakarta Sans"), ui-sans-serif, system-ui, "Segoe UI", Tahoma, sans-serif;
+  --stack-mono: var(--font-noto-arabic, "Noto Sans Arabic"), var(--font-jetbrains, "JetBrains Mono"), ui-monospace, Menlo, Consolas, monospace;
+}
+
+html[lang="am"] {
+  --stack-display: var(--font-noto-serif-ethiopic, "Noto Serif Ethiopic"), var(--font-cormorant, "Cormorant Garamond"), Georgia, "Times New Roman", serif;
+  --stack-sans: var(--font-noto-ethiopic, "Noto Sans Ethiopic"), var(--font-jakarta, "Plus Jakarta Sans"), ui-sans-serif, system-ui, "Nyala", "Kefa", sans-serif;
+  --stack-mono: var(--font-noto-ethiopic, "Noto Sans Ethiopic"), var(--font-jetbrains, "JetBrains Mono"), ui-monospace, Menlo, Consolas, monospace;
+}
+
+/*
+ * Arabic joins its letters, so spreading them apart breaks the words. Arabic and Ethiopic
+ * script also have no italics, and their tall marks need more room than the tight English headings give.
+ */
+html[lang="ar"] *,
+html[lang="am"] * {
+  letter-spacing: normal !important;
+}
+
+html[lang="ar"] .italic,
+html[lang="am"] .italic {
+  font-style: normal;
+}
+
+html[lang="ar"] .font-display,
+html[lang="am"] .font-display {
+  line-height: 1.3;
+}
+
+/* The big home title. Words in other languages run longer, so the type is a little smaller there. */
+.hero-title {
+  font-size: clamp(3.2rem, 9.5vw, 7.5rem);
+}
+
+html[lang="tr"] .hero-title,
+html[lang="om"] .hero-title {
+  font-size: clamp(2.8rem, 7.8vw, 6.25rem);
+}
+
+html[lang="ar"] .hero-title,
+html[lang="am"] .hero-title {
+  font-size: clamp(2.6rem, 6.4vw, 5.25rem);
+}
+
+/* The title at the top of every other page. Longer words in other languages get a smaller size. */
+html[lang="tr"] .page-title,
+html[lang="om"] .page-title {
+  font-size: clamp(2.5rem, 9vw, 6rem);
+}
+
+html[lang="ar"] .page-title,
+html[lang="am"] .page-title {
+  font-size: clamp(2.5rem, 8vw, 5.25rem);
+}
+
+/* Small labels are set at 10 to 11 pixels. Arabic and Ethiopic script need a little more to stay readable. */
+html[lang="ar"] [class*="text-[10px]"],
+html[lang="am"] [class*="text-[10px]"],
+html[lang="ar"] [class*="text-[11px]"],
+html[lang="am"] [class*="text-[11px]"] {
+  font-size: 12.5px;
+}
+
+:root {
+  transition:
+    --bg 1.6s ease,
+    --surface 1.6s ease,
+    --surface-strong 1.6s ease,
+    --fg 1.6s ease,
+    --muted 1.6s ease,
+    --accent 1.6s ease,
+    --accent-contrast 1.6s ease,
+    --line 1.6s ease,
+    --glow-a 1.6s ease,
+    --glow-b 1.6s ease;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--fg);
+  scroll-behavior: smooth;
+  scrollbar-color: color-mix(in srgb, var(--accent) 45%, transparent) transparent;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+main {
+  flex: 1;
+}
+
+main:focus {
+  outline: none;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  border-radius: 9999px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Page transition: each navigation fades and rises in. */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.page-enter {
+  animation: page-enter 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Ambient background. */
+.fx-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(100px);
+  opacity: 0.2;
+}
+
+.fx-orb-a {
+  top: -14rem;
+  right: -12rem;
+  width: 46rem;
+  height: 46rem;
+  background: var(--glow-a);
+  animation: drift-a 32s ease-in-out infinite alternate;
+}
+
+.fx-orb-b {
+  bottom: -18rem;
+  left: -14rem;
+  width: 40rem;
+  height: 40rem;
+  background: var(--glow-b);
+  opacity: 0.16;
+  animation: drift-b 38s ease-in-out infinite alternate;
+}
+
+.fx-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 72px 72px;
+  opacity: 0.45;
+  mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%);
+}
+
+@keyframes drift-a {
+  to {
+    transform: translate(-6rem, 5rem) scale(1.12);
+  }
+}
+
+@keyframes drift-b {
+  to {
+    transform: translate(7rem, -4rem) scale(1.1);
+  }
+}
+
+/* Hero crystal orbits. */
+.orbit {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.orbit-a {
+  animation: spin 46s linear infinite;
+}
+
+.orbit-b {
+  animation: spin 62s linear infinite reverse;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.crystal-float {
+  animation: float 9s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  50% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+}
+
+.hairline {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.45;
+}
+
+.gold-text {
+  background: linear-gradient(100deg, var(--accent) 0%, var(--fg) 55%, var(--accent) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 9s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Hero entrance: lines rise in one after another. */
+.rise {
+  opacity: 0;
+  animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(0.12s + var(--i, 0) * 0.09s);
+}
+
+.rise-1 { --i: 1; }
+.rise-2 { --i: 2; }
+.rise-3 { --i: 3; }
+.rise-4 { --i: 4; }
+.rise-5 { --i: 5; }
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/*
+ * Scroll reveal. Where the browser supports scroll-driven animation, blocks fade up as they
+ * enter the screen. Where it does not, they are simply visible, so nothing ever stays hidden.
+ */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: reveal-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 38%;
+  }
+
+  .reveal-d1 { animation-range: entry 4% entry 42%; }
+  .reveal-d2 { animation-range: entry 10% entry 48%; }
+  .reveal-d3 { animation-range: entry 16% entry 54%; }
+}
+
+/* Cards that glow where the pointer is. */
+.spotlight {
+  position: relative;
+  isolation: isolate;
+}
+
+.spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 0%),
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.spotlight:hover::before {
+  opacity: 1;
+}
+
+/* Skills strip. */
+.marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: none;
+  animation: marquee 90s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Right to left: the strip starts at the right edge and grows to the left, so it slides the other way. */
+html[dir="rtl"] .marquee-track {
+  animation-name: marquee-rtl;
+}
+
+@keyframes marquee-rtl {
+  to {
+    transform: translateX(50%);
+  }
+}
+
+/* Printing or saving as PDF: only the page content, on white, with nothing hidden or animated. */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  [data-chrome],
+  .skip-link {
+    display: none !important;
+  }
+
+  :root:root:root:root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-strong: #ffffff;
+    --fg: #111111;
+    --muted: #3d3d3d;
+    --accent: #6b4e0c;
+    --accent-contrast: #ffffff;
+    --line: #cfcfcf;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .reveal,
+  .rise,
+  .page-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .gold-text {
+    background: none !important;
+    color: #111111 !important;
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  :root {
+    transition: none;
+  }
+
+  .rise {
+    opacity: 1;
+    animation: none;
+  }
+
+  .reveal,
+  .marquee-track,
+  html[dir="rtl"] .marquee-track {
+    animation: none;
+  }
+
+  .page-enter,
+  .fx-orb-a,
+  .fx-orb-b,
+  .orbit-a,
+  .orbit-b,
+  .crystal-float,
+  .pulse-dot,
+  .gold-text {
+    animation: none;
+  }
+}

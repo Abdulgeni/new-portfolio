@@ -1,0 +1,1196 @@
+{
+  "_meta": {
+    "schemaVersion": "1.0",
+    "lastReviewed": "2026-11-19",
+    "rules": [
+      "No testimonials key. No uptime, telemetry, or typed-in GitHub statistics.",
+      "Show a Verified badge only when credentialUrl is a real URL (not PASTE_URL_HERE or null).",
+      "Never render the string [VERIFY]; hide any field that contains it until it is resolved.",
+      "Resolve {{publicRepos}} from githubStats at runtime; {{liveDeployments}} comes from verifiedCounts.",
+      "status enum: live | pre-launch | open-source | apk-build | dev-build | cli"
+    ]
+  },
+  "personalInfo": {
+    "name": "Abdulgeni Abdulaziz",
+    "handle": "Uskuplu",
+    "location": "Addis Ababa, Ethiopia",
+    "timezone": "EAT (UTC+3)",
+    "pronunciationNote": null
+  },
+  "headline": "Full Stack AI Engineer",
+  "tagline": "RAG & Agents · Automation · Next.js · Security-minded",
+  "positioning": {
+    "primaryTitle": "Full Stack AI Engineer",
+    "alsoOpenTo": [
+      "AI Automation Engineer",
+      "LLM Application Developer",
+      "Full Stack Developer",
+      "AI Trainer / LLM Evaluation Specialist"
+    ],
+    "oneLine": "Self-taught engineer, building since 2023, who ships tested, security-minded AI and full-stack systems."
+  },
+  "summary": {
+    "short": "Full Stack AI Engineer, self-taught and building since 2023. I build RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling, and I engineer them for correctness.",
+    "long": "Full Stack AI Engineer, self-taught and building since 2023, with {{publicRepos}} public repositories and {{liveDeployments}} live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish."
+  },
+  "verifiedCounts": {
+    "publicRepos": 44,
+    "liveDeployments": 20,
+    "asOf": "2026-11-16",
+    "source": "owner-confirmed",
+    "note": "Prefer the live GitHub value for publicRepos. liveDeployments cannot be fetched, so update it by hand when it changes."
+  },
+  "githubStats": {
+    "username": "Abdulgeni",
+    "fetchLive": true,
+    "endpoint": "https://api.github.com/users/Abdulgeni",
+    "fields": [
+      "public_repos",
+      "followers"
+    ],
+    "cache": "revalidate hourly",
+    "fallbackIfFetchFails": "hide the block; do not show typed-in numbers"
+  },
+  "availability": {
+    "status": "available",
+    "from": "immediately",
+    "hoursPerWeek": "30+",
+    "mode": "remote",
+    "engagementTypes": [
+      "freelance contract",
+      "hourly",
+      "full-time remote"
+    ],
+    "focus": [
+      "RAG & agents",
+      "full-stack development",
+      "workflow automation",
+      "AI output and code evaluation"
+    ],
+    "rate": null,
+    "rateNote": "Provided on request; do not display a public rate."
+  },
+  "skills": [
+    {
+      "group": "AI / RAG",
+      "items": [
+        "OpenAI API",
+        "Gemini API",
+        "LangChain",
+        "RAG pipelines",
+        "ChromaDB",
+        "Sentence Transformers",
+        "CLIP",
+        "Hugging Face",
+        "Model Context Protocol (MCP)",
+        "Prompt engineering",
+        "LLM evaluation"
+      ]
+    },
+    {
+      "group": "Automation",
+      "items": [
+        "n8n",
+        "Zapier",
+        "Airtable",
+        "GitHub Actions",
+        "Webhooks",
+        "Slack API",
+        "REST APIs"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "TanStack",
+        "Accessible and RTL (English/Arabic) interfaces"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Python (FastAPI)",
+        "PostgreSQL",
+        "Prisma",
+        "SQLite",
+        "Better Auth",
+        "NextAuth",
+        "Stripe"
+      ]
+    },
+    {
+      "group": "Mobile",
+      "items": [
+        "Flutter (Dart)",
+        "React Native (Expo)"
+      ]
+    },
+    {
+      "group": "DevOps & Testing",
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "Kubernetes (coursework + KubeGuard project)",
+        "GitHub Actions CI",
+        "Turborepo",
+        "Vitest",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "Security",
+      "items": [
+        "OWASP Top 10",
+        "Secure coding",
+        "mTLS and JWT authentication",
+        "Dependency and container vulnerability scanning"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Dart",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "Postman",
+        "Linux CLI",
+        "Vercel"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "independent",
+      "company": "Independent",
+      "type": "self-employed",
+      "location": "Remote",
+      "roles": [
+        {
+          "title": "Independent Full Stack AI Engineer",
+          "start": "2023",
+          "end": "present"
+        }
+      ],
+      "summary": "Self-directed product engineering and open source.",
+      "highlights": [
+        "Built {{publicRepos}} public repositories since 2023, {{liveDeployments}} of them deployed with live links: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.",
+        "Engineer for correctness: atomic quota metering, SSRF-hardened fetching, idempotent payment webhooks, zero-trust service authentication, and test suites of 270 to 480+ tests on flagship security and mobile projects.",
+        "Added CI/CD pipelines with embedded security scanning to 5+ of my repositories.",
+        "Designed AI agents and automations: RAG assistants, an MCP server, a pull-request review bot, and n8n workflows connecting GitHub, Slack, Gmail and Airtable."
+      ]
+    },
+    {
+      "id": "goldenage",
+      "company": "GoldenAge Technology PLC",
+      "type": "internship / coordination",
+      "location": "Addis Ababa, Ethiopia",
+      "roles": [
+        {
+          "title": "Internship Coordinator",
+          "start": "2026-06",
+          "end": "2026-08"
+        },
+        {
+          "title": "Front-end Developer Intern",
+          "start": "2025-08",
+          "end": "2025-10"
+        }
+      ],
+      "summary": "Front-end intern in 2025, then coordinator of the company's internship program in 2026 (June–August).",
+      "highlights": [
+        "Led 7 student interns delivering OpsFlow, an 8-module operations platform built with Next.js, TypeScript, TanStack, NestJS, PostgreSQL/Prisma and Turborepo.",
+        "Wrote the software requirements specification and set up the team GitHub workflow, CI and daily standups.",
+        "Owned two modules end to end: Property Management and Executive Decision Support.",
+        "Built OpsFlow Mobile, a React Native / Expo staff companion app with JWT sign-in, role-based approvals, live comments and push notifications."
+      ],
+      "permissionToFeature": true
+    },
+    {
+      "id": "postwork",
+      "company": "Postwork AI",
+      "type": "freelance",
+      "location": "Remote",
+      "roles": [
+        {
+          "title": "AI Trainer & Code Quality Specialist",
+          "start": "2025-04",
+          "end": "2026-01"
+        }
+      ],
+      "workload": "40+ hours/week",
+      "highlights": [
+        "Rated and reviewed AI model outputs and evaluated AI-generated code for correctness and quality.",
+        "Trained AI models on n8n and Airtable automation tasks.",
+        "Built n8n and Airtable workflows as part of the training work."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "lumen",
+      "name": "Lumen",
+      "category": "Full-stack SaaS",
+      "featured": true,
+      "status": "pre-launch",
+      "statusNote": "Stripe is in test mode and the live link is a test deployment. No paying customers or users.",
+      "links": {
+        "live": "https://lumen-ai-saas.vercel.app/",
+        "repo": "https://github.com/Abdulgeni/lumen"
+      },
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript (strict)",
+        "Tailwind v4",
+        "Prisma 7 (Neon)",
+        "Better Auth",
+        "Stripe",
+        "Gemini",
+        "Resend",
+        "Upstash Redis",
+        "Three.js",
+        "Vitest",
+        "Playwright",
+        "axe-core",
+        "GitHub Actions"
+      ],
+      "tagline": "AI summarization SaaS with metering, billing and security engineered in from the start.",
+      "problem": "An earlier version of this product was a prototype whose security was unsound, so quotas, URL fetching and payments could not be trusted.",
+      "approach": "Rebuilt from scratch. Atomic quota metering, SSRF-hardened URL fetching, idempotent Stripe webhooks and a cleanup cron. Summaries from text, URL, PDF and DOCX in three modes (Executive Brief, Key Points, Deep Dive) and 20 output languages, with streaming and cancel. Free, Pro and Team plans with Stripe Checkout and Customer Portal.",
+      "outcome": "Behaviour is proven by tests rather than claimed: Vitest and database integration tests, Playwright end-to-end tests, axe-core accessibility checks and GitHub Actions CI.",
+      "verifiedMetrics": [
+        {
+          "label": "Quota concurrency test",
+          "value": "15 parallel requests against a 10-credit limit yield exactly 10"
+        },
+        {
+          "label": "Output languages",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "id": "chat-widget",
+      "name": "Embeddable Chat Widget",
+      "category": "RAG",
+      "featured": true,
+      "status": "live",
+      "statusNote": "Live demo deployment.",
+      "links": {
+        "live": "https://chat-widget-abdulgeni.vercel.app/",
+        "repo": "https://github.com/Abdulgeni/chat-widget"
+      },
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Gemini 2.5 Flash",
+        "Gemini embeddings",
+        "SQLite",
+        "WebSocket"
+      ],
+      "license": "MIT",
+      "tagline": "One script tag adds a document-grounded AI assistant to any website.",
+      "problem": "Adding an AI assistant to a third-party site without style clashes and without exposing the backend.",
+      "approach": "Shadow DOM isolation, WebSocket streaming with HTTP fallback, and PDF-grounded answers through chunking, Gemini embeddings and top-K retrieval. Per-client security: domain allowlist, rate limiting, origin validation and JWT. Admin dashboard and SQLite backups.",
+      "outcome": "A rebuilt, security-first version of an earlier widget, embeddable with a single script tag.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "al-usra-gemstone",
+      "name": "AL-USRA GEMSTONE",
+      "category": "Web",
+      "featured": true,
+      "status": "live",
+      "links": {
+        "live": "https://al-usra-gemstone.vercel.app/",
+        "repo": "https://github.com/Abdulgeni/al-usra-gemstone"
+      },
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind 4",
+        "NextAuth",
+        "Sanity CMS (embedded)",
+        "Resend"
+      ],
+      "tagline": "Bilingual (English/Arabic, RTL) luxury catalogue for untreated Ethiopian gemstones sold by appointment.",
+      "problem": "A family gemstone business needed a bilingual catalogue that serves jewelers and collectors by appointment.",
+      "approach": "Full RTL support alongside English, a filterable gallery, an embedded Sanity CMS for content editing, and Resend-powered inquiry forms.",
+      "outcome": "A live bilingual catalogue with a content workflow the owners can manage.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "opsflow",
+      "name": "OpsFlow",
+      "category": "Team platform",
+      "featured": true,
+      "status": "live",
+      "links": {
+        "live": "https://opsflow-golden-age.vercel.app",
+        "repo": "https://github.com/Abdulgeni/opsflow-test"
+      },
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "TanStack",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma",
+        "Turborepo"
+      ],
+      "role": "Internship Coordinator: led 7 student interns, wrote the SRS, set up GitHub, CI and standups; owned Property Management and Executive Decision Support.",
+      "tagline": "8-module operations platform built by a team of 7 student interns.",
+      "problem": "Deliver a multi-module operations platform with a team of student interns working in parallel.",
+      "approach": "SRS first, then a monorepo with shared tooling, CI and daily standups. I owned two modules end to end.",
+      "outcome": "A live, working platform delivered by the team.",
+      "verifiedMetrics": [
+        {
+          "label": "Modules",
+          "value": "8"
+        },
+        {
+          "label": "Team size (interns)",
+          "value": "7"
+        }
+      ],
+      "permissionToFeature": true
+    },
+    {
+      "id": "opsflow-mobile",
+      "name": "OpsFlow Mobile",
+      "category": "Mobile",
+      "featured": false,
+      "status": "dev-build",
+      "statusNote": "Expo dev-client build; not published to a store.",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/opsflow-mobile-app"
+      },
+      "stack": [
+        "TypeScript",
+        "Expo Router",
+        "React Native",
+        "TanStack Query",
+        "Socket.IO",
+        "Expo Notifications",
+        "Firebase"
+      ],
+      "tagline": "Staff-only companion app for OpsFlow.",
+      "problem": "The backend also serves client-portal accounts, so the app had to refuse client accounts at sign-in instead of failing later.",
+      "approach": "Staff-only JWT sign-in, properties list, search and detail, workflow approvals with RBAC, an admin-only reopen flow with a required reason, live comments over WebSocket and push notifications.",
+      "outcome": "Built solo, with behaviour kept consistent with the web dashboard.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests passing",
+          "value": "19"
+        },
+        {
+          "label": "Typecheck",
+          "value": "clean"
+        }
+      ]
+    },
+    {
+      "id": "halal-market",
+      "name": "Halal Market",
+      "category": "Mobile",
+      "featured": true,
+      "status": "apk-build",
+      "statusNote": "EAS-built Android APK; no store listing.",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/Seller-mobile"
+      },
+      "stack": [
+        "React Native",
+        "Expo",
+        "Turborepo",
+        "Zod",
+        "TanStack Query",
+        "Vitest",
+        "FlashList"
+      ],
+      "tagline": "Seller app for certified halal commerce, built contract-first.",
+      "problem": "Payments and orders must survive app crashes and retries without double-charging.",
+      "approach": "Contract-first monorepo where Zod schemas generate all types. TanStack Query owns server state. All mutations carry client UUID idempotency keys. A typed 6-state payment and order machine, modelled on Telebirr, CBE Birr and M-Pesa flows, with an offline mutation queue.",
+      "outcome": "Crash-safe payment states proven by transition tests.",
+      "verifiedMetrics": [
+        {
+          "label": "Test suites / tests",
+          "value": "27 / 99, all passing"
+        },
+        {
+          "label": "Packages",
+          "value": "4 packages + 1 app"
+        },
+        {
+          "label": "Order state machine",
+          "value": "6 states, 11 transition tests"
+        },
+        {
+          "label": "Architecture decision records",
+          "value": "17"
+        }
+      ]
+    },
+    {
+      "id": "field-app",
+      "name": "Field App",
+      "category": "Mobile",
+      "featured": false,
+      "status": "apk-build",
+      "statusNote": "Android APK, release v0.1.1-polished.",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/field_app"
+      },
+      "stack": [
+        "Flutter",
+        "Dart",
+        "SQLCipher",
+        "Dart shelf backend"
+      ],
+      "tagline": "Offline-first field data collection.",
+      "problem": "Make offline-first actually mean it: no lost writes, no corrupted syncs, and no trust in the device clock.",
+      "approach": "An encrypted SQLCipher database as the source of truth. Every write and its outbox row commit in one transaction. Crashes mid-sync reset in-flight rows on boot. Per-field last-writer-wins by server timestamp, never the device clock.",
+      "outcome": "Encryption verified on a real device by dumping the database and confirming it is not plaintext.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests passing",
+          "value": "430+"
+        },
+        {
+          "label": "Analyzer issues",
+          "value": "0"
+        },
+        {
+          "label": "Architecture contract tests",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "id": "ai-assistant",
+      "name": "AI Assistant (Arabic-first)",
+      "category": "Mobile",
+      "featured": false,
+      "status": "apk-build",
+      "statusNote": "Debug APK on the latest GitHub release; iOS via flutter run.",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/ai_assistant",
+        "apk": "https://github.com/Abdulgeni/ai_assistant/releases/latest"
+      },
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Drift (SQLite FTS5)",
+        "SSE streaming"
+      ],
+      "tagline": "Arabic-first assistant with streaming, RTL-safe UI and half-duplex voice.",
+      "problem": "Arabic search on SQLite FTS5 silently fails with the default tokenizer because articles and conjunctions attach to words, so one word cannot match its definite form.",
+      "approach": "Rebuilt search on FTS5 trigram tokenizing with a hand-written Arabic normalizer (alef, hamza, ta-marbuta and ya variants, digit folding) and a LIKE fallback under 3 characters. Verified the SQL before writing Dart. Real SSE token streaming, Markdown answers, offline history and an edge-gateway security model.",
+      "outcome": "Working Arabic full-text search and an RTL-safe interface.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests passing",
+          "value": "377 / 377"
+        },
+        {
+          "label": "WCAG contrast tests",
+          "value": "56"
+        },
+        {
+          "label": "Arabic plural categories covered",
+          "value": "6 of 6"
+        }
+      ]
+    },
+    {
+      "id": "invoice-scanner",
+      "name": "Invoice Scanner",
+      "category": "Mobile",
+      "featured": false,
+      "status": "apk-build",
+      "statusNote": "Sideloadable Android APK; Gemini extraction is wired but not exercised against real invoices (a demo extractor is included).",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/invoice_scanner-app"
+      },
+      "stack": [
+        "Flutter",
+        "Drift (SQLite)",
+        "BLoC",
+        "Firebase (AI Logic, App Check, Auth, Remote Config)"
+      ],
+      "tagline": "Camera capture, Gemini Vision extraction and an editable review screen.",
+      "problem": "Controlled text fields rebuilt one frame late and clobbered keystrokes in flight.",
+      "approach": "Each field keeps a bounded ring of recently reported values to tell its own echo from a real external change. Domain-layer purity enforced by a static-analysis test. Money stored as integer minor units with explicit currency. An offline extraction queue retries only reads the user asked for.",
+      "outcome": "A review screen defended by a dedicated test group.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests",
+          "value": "483 passing, 7 skipped"
+        },
+        {
+          "label": "Analyzer issues",
+          "value": "0"
+        },
+        {
+          "label": "Modules delivered",
+          "value": "13 of 13"
+        }
+      ]
+    },
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "category": "Security",
+      "featured": true,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/bastion"
+      },
+      "stack": [
+        "SPIFFE mTLS",
+        "Ed25519 JWT",
+        "Vault",
+        "Docker"
+      ],
+      "tagline": "Zero-trust service mesh reference architecture.",
+      "problem": "Make every internal hop authenticated, encrypted and replay-protected end to end.",
+      "approach": "SPIFFE mTLS, Ed25519 JWTs with single-use replay protection, and Vault-derived API keys, fail-closed. A security pipeline with gating scanners.",
+      "outcome": "The pipeline caught two real incidents in its own repository (a leaked CA key in git history and a leaked diagnostic file). I rotated the key and documented the incomplete first fix.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests",
+          "value": "296 across 37 suites"
+        },
+        {
+          "label": "Containers",
+          "value": "5"
+        },
+        {
+          "label": "Gating scanners",
+          "value": "5"
+        },
+        {
+          "label": "NIST SP 800-207 tenets enforced",
+          "value": "7"
+        },
+        {
+          "label": "Demos passing",
+          "value": "4 of 4"
+        }
+      ]
+    },
+    {
+      "id": "kubeguard",
+      "name": "KubeGuard",
+      "category": "Security",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/kubeguard"
+      },
+      "stack": [
+        "Python",
+        "Docker",
+        "Kubernetes"
+      ],
+      "tagline": "Scans Docker images and Kubernetes manifests for misconfigurations and CVEs.",
+      "problem": "Check images for CVEs without ever executing an untrusted image.",
+      "approach": "Statically enumerates packages from image layer tarballs (dpkg and apk databases via docker save), with an explicitly hardened opt-in when static enumeration fails. 13 rules across pod security, RBAC, secrets and CVEs, and an NVD circuit breaker.",
+      "outcome": "Image scanning that never runs the image.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests",
+          "value": "361"
+        },
+        {
+          "label": "Coverage",
+          "value": "97%"
+        },
+        {
+          "label": "Rules",
+          "value": "13"
+        },
+        {
+          "label": "Output formats",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "id": "aegis",
+      "name": "Aegis",
+      "category": "Security",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/aegis"
+      },
+      "stack": [
+        "Python",
+        "OSV.dev",
+        "SQLite cache"
+      ],
+      "tagline": "Lock-file vulnerability scanner for PyPI, npm and Go.",
+      "problem": "Do not trust a vulnerability feed blindly; re-verify applicability locally.",
+      "approach": "Re-checks applicability with each ecosystem own version ordering (PEP 440 and semver), computes the exact minimum safe fix, and produces byte-identical deterministic output. Batches OSV requests with a 24-hour cache.",
+      "outcome": "Prioritized, computed remediation in table, JSON, SARIF and Markdown.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests",
+          "value": "460"
+        },
+        {
+          "label": "Output formats",
+          "value": "4"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "3"
+        },
+        {
+          "label": "OSV batching",
+          "value": "1 call per 1,000 packages"
+        }
+      ]
+    },
+    {
+      "id": "phishguard",
+      "name": "PhishGuard",
+      "category": "Security",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/phishguard"
+      },
+      "stack": [
+        "Python",
+        "FastAPI",
+        "scikit-learn"
+      ],
+      "tagline": "Phishing URL and email classifier.",
+      "problem": "Keep the training and serving feature contract frozen while WHOIS lookups stay time-bounded.",
+      "approach": "A calibrated 20-feature tree ensemble (17 lexical, 3 host). WHOIS is bounded by a wall-clock budget, never blocks a response, and degrades to sentinels under injected delays.",
+      "outcome": "A classifier that degrades gracefully instead of hanging.",
+      "verifiedMetrics": [
+        {
+          "label": "Tests",
+          "value": "272"
+        },
+        {
+          "label": "Features",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "category": "Security",
+      "featured": false,
+      "status": "cli",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/argus"
+      },
+      "stack": [
+        "Python",
+        "pandas",
+        "scikit-learn (IsolationForest)"
+      ],
+      "tagline": "Log-analytics CLI with anomaly detection and optional LLM summaries.",
+      "problem": "Wrap a non-deterministic, network-dependent LLM in a pipeline that stays deterministic, offline-safe and fail-closed.",
+      "approach": "Streams nginx, JSONL and syslog logs into per-entity, per-window features and flags anomalies. Secrets are scrubbed before the prompt is built and before the cache key is hashed. Same input and seed give byte-identical output, with a guaranteed template fallback.",
+      "outcome": "Credentials never reach the network or the disk cache.",
+      "verifiedMetrics": [
+        {
+          "label": "Log parsers",
+          "value": "3"
+        },
+        {
+          "label": "Report formats",
+          "value": "3"
+        },
+        {
+          "label": "Pipeline stages",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "id": "agentic-rag",
+      "name": "Agentic RAG",
+      "category": "AI agents",
+      "featured": true,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/agentic-rag"
+      },
+      "stack": [
+        "Python",
+        "LangChain",
+        "ChromaDB",
+        "Streamlit"
+      ],
+      "tagline": "An agent that refines its own queries and checks retrieval quality before it answers.",
+      "problem": "A single retrieval pass often returns weak context.",
+      "approach": "The agent evaluates search quality, reformulates queries iteratively and verifies the answer against retrieved context.",
+      "outcome": "Iterative retrieval with a quality check.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "vulnalert",
+      "name": "VulnAlert",
+      "category": "Automation",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/vulnalert"
+      },
+      "stack": [
+        "n8n",
+        "Python",
+        "GitHub Webhooks",
+        "Slack API"
+      ],
+      "tagline": "Forwards GitHub Dependabot security events to Slack.",
+      "problem": "Security alerts sit unread in repository tabs.",
+      "approach": "An event-driven workflow turns GitHub webhook events into formatted Slack alerts.",
+      "outcome": "Alerts arrive in about 5 seconds and cover 7+ of my own repositories.",
+      "verifiedMetrics": [
+        {
+          "label": "Alert delivery",
+          "value": "about 5 seconds (owner-measured)"
+        },
+        {
+          "label": "Repositories monitored",
+          "value": "7+ (my own)"
+        }
+      ]
+    },
+    {
+      "id": "pr-review-bot",
+      "name": "Agentic PR Review Bot",
+      "category": "AI agents",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/pr-review-bot"
+      },
+      "stack": [
+        "Python",
+        "Gemini 2.5 Flash",
+        "GitHub Actions",
+        "Slack API"
+      ],
+      "tagline": "Reviews pull requests for bugs, security issues and edge cases.",
+      "problem": "Review feedback comes late.",
+      "approach": "A GitHub Action fetches the diff on PR open or update, analyzes it with Gemini and posts structured comments on the PR, with Slack summaries.",
+      "outcome": "Automated first-pass review on every pull request.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "invoice-extractor-mcp",
+      "name": "Invoice Extractor MCP Server",
+      "category": "AI agents",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/invoice-extractor-mcp"
+      },
+      "stack": [
+        "Python",
+        "MCP SDK",
+        "Gemini Vision"
+      ],
+      "tagline": "Exposes invoice extraction as a tool callable from Claude Desktop.",
+      "problem": "Make a standalone AI capability reusable by any MCP-compatible agent.",
+      "approach": "An MCP server that extracts vendor, invoice number, date and total from invoice images.",
+      "outcome": "A reusable building block for agent pipelines.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "invoice-extractor",
+      "name": "Invoice & Document Extractor",
+      "category": "AI",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/invoice-extractor"
+      },
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Gemini 2.5 Flash Vision"
+      ],
+      "tagline": "Extracts vendor, amount, date and line items from invoice images.",
+      "problem": "Manual invoice data entry.",
+      "approach": "A web app that sends invoice images to Gemini Vision and returns structured fields.",
+      "outcome": "Structured invoice data from an uploaded image.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "support-bot",
+      "name": "WhatsApp Support Bot",
+      "category": "RAG",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/support-bot"
+      },
+      "stack": [
+        "Python",
+        "LangChain",
+        "Twilio",
+        "ChromaDB",
+        "OpenAI API"
+      ],
+      "tagline": "Customer-support assistant for WhatsApp backed by a RAG knowledge base.",
+      "problem": "Answer product questions from business documentation, and hand over to a human when unsure.",
+      "approach": "Retrieves from a knowledge base, keeps per-user conversation memory, escalates to a human when confidence is low and logs interactions for review.",
+      "outcome": "A working support-bot reference implementation.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "multidoc-rag",
+      "name": "Multi-Document RAG",
+      "category": "RAG",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/multidoc-rag"
+      },
+      "stack": [
+        "Python",
+        "Sentence Transformers",
+        "ChromaDB"
+      ],
+      "tagline": "Search across several PDFs with source attribution.",
+      "problem": "Questions span several documents.",
+      "approach": "Indexes multiple PDFs together and attributes each answer to its source.",
+      "outcome": "Cross-document retrieval with citations.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "multimodal-rag",
+      "name": "Multimodal RAG",
+      "category": "RAG",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/multimodal-rag"
+      },
+      "stack": [
+        "Python",
+        "CLIP",
+        "ChromaDB"
+      ],
+      "tagline": "Unified search across PDFs and images.",
+      "problem": "Relevant content lives in both text and images.",
+      "approach": "CLIP embeddings place text and images in one vector space.",
+      "outcome": "A single search over both.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "email-automation",
+      "name": "AI Email Automation",
+      "category": "Automation",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/email-automation"
+      },
+      "stack": [
+        "n8n",
+        "OpenAI API",
+        "Gmail API"
+      ],
+      "tagline": "Classifies incoming email by intent, drafts replies and notifies the team.",
+      "problem": "Inbox triage is repetitive.",
+      "approach": "An n8n workflow classifies intent, drafts a reply and posts a notification.",
+      "outcome": "A reusable, importable workflow.",
+      "verifiedMetrics": []
+    },
+    {
+      "id": "social-automation",
+      "name": "AI Social Media Automation",
+      "category": "Automation",
+      "featured": false,
+      "status": "open-source",
+      "links": {
+        "repo": "https://github.com/Abdulgeni/social-automation"
+      },
+      "stack": [
+        "n8n",
+        "Gemini 2.0 Flash",
+        "Buffer API"
+      ],
+      "tagline": "Generates platform-specific posts and schedules them via Buffer.",
+      "problem": "Writing and scheduling posts per platform.",
+      "approach": "An n8n workflow turns one topic into platform-optimised posts and schedules them through Buffer.",
+      "outcome": "Topic in, scheduled posts out.",
+      "verifiedMetrics": []
+    }
+  ],
+  "otherWork": [
+    {
+      "name": "CLI coding-challenges repository",
+      "repo": "https://github.com/Abdulgeni/cli-challenges"
+    },
+    {
+      "name": "LLM evaluation dataset",
+      "repo": "https://github.com/Abdulgeni/llm-evaluator"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Adama Science and Technology University (ASTU)",
+      "location": "Adama, Ethiopia",
+      "degree": "BSc",
+      "field": "Computer Science & Engineering",
+      "status": "in progress (5th year)",
+      "expectedEnd": "2027-07",
+      "coursework": [
+        "Data Structures & Algorithms",
+        "Database Systems",
+        "Web Development",
+        "Machine Learning",
+        "Operating Systems",
+        "Computer Networks",
+        "OOP",
+        "Cybersecurity Fundamentals"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Generative AI Fundamentals (8 skill badges)",
+      "type": "certificate",
+      "issuer": "Google Cloud Skills Boost",
+      "issued": null,
+      "credentialUrl": "https://www.cloudskillsboost.google/public_profiles/2b97afbd-cf26-44b5-8a1d-f869e1cb4175"
+    },
+    {
+      "name": "Intro to Machine Learning",
+      "type": "certificate",
+      "issuer": "Kaggle",
+      "issued": null,
+      "credentialUrl": "https://www.kaggle.com/learn/certification/abdulgeniabdulaziz/intro-to-machine-learning"
+    },
+    {
+      "name": "Python",
+      "type": "certificate",
+      "issuer": "Kaggle",
+      "issued": null,
+      "credentialUrl": "https://www.kaggle.com/learn/certification/abdulgeniabdulaziz/python"
+    },
+    {
+      "name": "Pandas",
+      "type": "certificate",
+      "issuer": "Kaggle",
+      "issued": null,
+      "credentialUrl": "https://www.kaggle.com/learn/certification/abdulgeniabdulaziz/pandas"
+    },
+    {
+      "name": "Intro to AI Ethics",
+      "type": "certificate",
+      "issuer": "Kaggle",
+      "issued": null,
+      "credentialUrl": "https://www.kaggle.com/learn/certification/abdulgeniabdulaziz/intro-to-ai-ethics"
+    },
+    {
+      "name": "JavaScript Algorithms and Data Structures",
+      "type": "certificate",
+      "issuer": "freeCodeCamp",
+      "issued": null,
+      "credentialUrl": "https://freecodecamp.org/certification/abdulgeni/javascript-algorithms-and-data-structures"
+    },
+    {
+      "name": "Front End Development Libraries",
+      "type": "certificate",
+      "issuer": "freeCodeCamp",
+      "issued": null,
+      "credentialUrl": "https://freecodecamp.org/certification/abdulgeni/front-end-development-libraries"
+    },
+    {
+      "name": "Docker Foundations Professional Certificate",
+      "type": "certificate",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/2f26ab5038f0bfffe812a65f346b017ae171e9bf7b1e4c6917f7646fcdd59064"
+    },
+    {
+      "name": "Certified Ethical Hacker (CEH) course, completion certificate",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": "2026-08",
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/9a1be3b3f5c825ed389107241564f4a734f0f5f676ebbb5e518fe93ffb5b5215",
+      "disclaimer": "Course completion. Not the EC-Council CEH certification."
+    },
+    {
+      "name": "CompTIA Security+ (SY0-701) Cert Prep by Infosec",
+      "type": "exam-prep",
+      "issuer": "LinkedIn Learning",
+      "issued": "2026-08",
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/3a2e49cf34efd478e39a0ec9a149016e91af1629bbd44b7ecd65f86f72f0c29d",
+      "disclaimer": "Exam preparation course. Not the CompTIA Security+ certification."
+    },
+    {
+      "name": "Learning Docker",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/7cc6c279021ba66308dbc21d4fbd81d6aeafdd61a3b20b1d9dafff8e8d6224b9"
+    },
+    {
+      "name": "Docker: Your First Project",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/69de0122da23396a40e165ad22412bb5a7c148294b193a39ebbee6c9aa29b6a5"
+    },
+    {
+      "name": "Learning Docker Compose",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/e0b351576c6b5d6ed13817b6a4f3915ea95febcb4d6d9fe30ef002545972e8e2"
+    },
+    {
+      "name": "Learning Kubernetes",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/0e0c4672e247660493be09cf46da4ef0b9d2441c7324a863006486ff7eb0551f"
+    },
+    {
+      "name": "Microservices: Design Patterns",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/3c17e2001669257d7fb8870f645518b1b8141c8833e8a8f1183e80dd43b29c32"
+    },
+    {
+      "name": "Software Architecture: Patterns for Developers",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/94f1533d938b3f753e38b7a191a7258d71c46a471e53751efc7f923aadbe97a2"
+    },
+    {
+      "name": "Machine Learning with Python series (Foundations, Decision Trees, Logistic Regression, k-Means)",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/c21ee1714d4ad15e22b7e113e447d616540e509975e99c5d3da8f3b5bc0ff82e"
+    },
+    {
+      "name": "AI Foundations: Machine Learning",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/c76695f6a12121267fb2d59f05df9d2db76fbd64bd46ecc9a079443b96733ff7"
+    },
+    {
+      "name": "Processing Text with Python",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/00b5d71d04df9ee204291cf91c763994db2bc7120f08076a4e084eebe1fb2528"
+    },
+    {
+      "name": "React Essential Training",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/ffa05c943fcb26eab77c1de606dee57381011a7e10164285f014a68849267b1f"
+    },
+    {
+      "name": "Learning Arduino",
+      "type": "course",
+      "issuer": "LinkedIn Learning",
+      "issued": null,
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/c7d9bd3b599e4b279aa12d06567284da417b6779028761d147b0f67b998aef12"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "fluent"
+    },
+    {
+      "name": "Arabic",
+      "level": "fluent"
+    },
+    {
+      "name": "Turkish",
+      "level": "fluent"
+    },
+    {
+      "name": "Amharic",
+      "level": "native"
+    },
+    {
+      "name": "Afaan Oromo",
+      "level": "native"
+    }
+  ],
+  "contact": {
+    "email": "abdulgeniabdulaziz@gmail.com",
+    "phone": null,
+    "phoneShowOnSite": false,
+    "preferredContact": "email",
+    "responseNote": null
+  },
+  "links": {
+    "github": "https://github.com/Abdulgeni",
+    "linkedin": "https://www.linkedin.com/in/abdulgeni-abdulaziz-7bb360401",
+    "portfolio": "https://abdulgeni-abdulaziz.vercel.app",
+    "other": [
+      {
+        "label": "X",
+        "handle": "@____Secw",
+        "show": false
+      },
+      {
+        "label": "Behance",
+        "handle": "aliuskuplu",
+        "show": false
+      }
+    ]
+  },
+  "seo": {
+    "title": "Abdulgeni Abdulaziz | Full Stack AI Engineer",
+    "description": "Full Stack AI Engineer building RAG systems, LLM agents, MCP servers, full-stack SaaS and mobile apps. Tested, security-minded, open to remote work.",
+    "keywords": [
+      "Full Stack AI Engineer",
+      "RAG",
+      "LLM agents",
+      "MCP",
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "Flutter",
+      "React Native",
+      "n8n",
+      "automation",
+      "remote"
+    ]
+  }
+}
