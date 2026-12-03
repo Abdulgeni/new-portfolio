@@ -6,7 +6,7 @@
 
 <br>
 
-[![Live site](https://img.shields.io/badge/LIVE_SITE-abdulgeni.vercel.app-E0B25A?style=for-the-badge&labelColor=0A1020)](https://abdulgeni.vercel.app)
+[![Live site](https://img.shields.io/badge/LIVE_SITE-abdulgeni--abdulaziz.me-E0B25A?style=for-the-badge&labelColor=0A1020)](https://abdulgeni-abdulaziz.me)
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-0A1020?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-0A1020?style=flat-square&logo=react&logoColor=61DAFB)
@@ -15,7 +15,7 @@
 ![Vercel](https://img.shields.io/badge/Vercel-0A1020?style=flat-square&logo=vercel&logoColor=white)
 ![Node](https://img.shields.io/badge/Node-%E2%89%A520.9-0A1020?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 
-**[Work](https://abdulgeni.vercel.app/work)** &nbsp;&#183;&nbsp; **[Ask the AI](https://abdulgeni.vercel.app/ask)** &nbsp;&#183;&nbsp; **[Resume](https://abdulgeni.vercel.app/resume)** &nbsp;&#183;&nbsp; **[Contact](https://abdulgeni.vercel.app/contact)**
+**[Work](https://abdulgeni-abdulaziz.me/work)** &nbsp;&#183;&nbsp; **[Ask the AI](https://abdulgeni-abdulaziz.me/ask)** &nbsp;&#183;&nbsp; **[Resume](https://abdulgeni-abdulaziz.me/resume)** &nbsp;&#183;&nbsp; **[Contact](https://abdulgeni-abdulaziz.me/contact)**
 
 </div>
 

@@ -115,7 +115,7 @@ test('structured data describes the project and cannot break out of its script t
   const data = projectJsonLd(findProject(s, 'bastion')!, s);
   assert.equal(data['@type'], 'SoftwareSourceCode');
   assert.equal(data.codeRepository, 'https://github.com/Abdulgeni/bastion');
-  assert.equal(data.url, 'https://abdulgeni.vercel.app/work/bastion');
+  assert.equal(data.url, 'https://abdulgeni-abdulaziz.me/work/bastion');
   const hostile = serializeJsonLd({ name: '</script><script>alert(1)</script>' });
   assert.ok(!hostile.includes('</script>'));
   assert.deepEqual(JSON.parse(hostile), { name: '</script><script>alert(1)</script>' });
