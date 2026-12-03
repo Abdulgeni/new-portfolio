@@ -55,8 +55,8 @@ export const ar: Glossary = {
   '15 parallel requests against a 10-credit limit yield exactly 10': '15 طلباً متوازياً مقابل حد 10 أرصدة تنتج 10 بالضبط',
   '296 across 37 suites': '296 عبر 37 مجموعة اختبار',
   '483 passing, 7 skipped': '483 ناجح، و7 متجاوَز',
-  'Full Stack AI Engineer, self-taught and building since 2023, with 44 public repositories and 20 live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish.':
-    'مهندس الذكاء الاصطناعي Full Stack، متعلّم ذاتياً وأبني منذ عام 2023، ولديّ 44 مستودعاً عاماً و20 نشراً حياً تشمل أنظمة RAG ووكلاء LLM وخوادم MCP وتطبيقات SaaS متكاملة وتطبيقات جوال وأدوات أمنية. أهندس أعمالي لتعمل بشكل صحيح: قياس حصص ذرّي، ومدخلات محصّنة، ومدفوعات لا تتكرر عند إعادة الطلب، ومجموعات اختبار آلية من 270 إلى ⁦480+⁩ اختباراً في المشاريع الرئيسية. مدرّب ذكاء اصطناعي وأخصائي جودة الشيفرة سابقاً في Postwork AI، ومنسّق سابق لـ 7 متدرّبين طلاب أنجزوا منصة تشغيلية من 8 وحدات في GoldenAge Technology. أتحدث الإنجليزية والعربية والتركية بطلاقة.',
+  'Full Stack AI Engineer, self-taught and building since 2023, with 50 public repositories and 10 live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish.':
+    'مهندس الذكاء الاصطناعي Full Stack، متعلّم ذاتياً وأبني منذ عام 2023، ولديّ 50 مستودعاً عاماً و10 نشراً حياً تشمل أنظمة RAG ووكلاء LLM وخوادم MCP وتطبيقات SaaS متكاملة وتطبيقات جوال وأدوات أمنية. أهندس أعمالي لتعمل بشكل صحيح: قياس حصص ذرّي، ومدخلات محصّنة، ومدفوعات لا تتكرر عند إعادة الطلب، ومجموعات اختبار آلية من 270 إلى ⁦480+⁩ اختباراً في المشاريع الرئيسية. مدرّب ذكاء اصطناعي وأخصائي جودة الشيفرة سابقاً في Postwork AI، ومنسّق سابق لـ 7 متدرّبين طلاب أنجزوا منصة تشغيلية من 8 وحدات في GoldenAge Technology. أتحدث الإنجليزية والعربية والتركية بطلاقة.',
   'freelance contract':
     'عقد عمل حر',
   'hourly':
@@ -97,8 +97,8 @@ export const ar: Glossary = {
     'عن بُعد',
   'Self-directed product engineering and open source.':
     'هندسة منتجات بتوجيه ذاتي ومشاريع مفتوحة المصدر.',
-  'Built 44 public repositories since 2023, 20 of them deployed with live links: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.':
-    'بنيت 44 مستودعاً عاماً منذ عام 2023، منها 20 منشورة بروابط حية: أنظمة RAG ووكلاء LLM وخوادم MCP وتطبيقات SaaS متكاملة وتطبيقات جوال وأدوات أمنية.',
+  'Built 50 public repositories since 2023 and shipped 10 live deployments: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.':
+    'بنيت 50 مستودعاً عاماً منذ عام 2023 ونفّذت 10 عمليات نشر حية: أنظمة RAG ووكلاء LLM وخوادم MCP وتطبيقات SaaS متكاملة وتطبيقات جوال وأدوات أمنية.',
   'Engineer for correctness: atomic quota metering, SSRF-hardened fetching, idempotent payment webhooks, zero-trust service authentication, and test suites of 270 to 480+ tests on flagship security and mobile projects.':
     'أهندس لتعمل الأمور بشكل صحيح: قياس حصص ذرّي، وجلب محصّن ضد SSRF، وخطّافات دفع (webhooks) لا تتكرر آثارها، ومصادقة خدمات بمبدأ انعدام الثقة، ومجموعات اختبار من 270 إلى ⁦480+⁩ اختباراً في مشاريع الأمن والجوال الرئيسية.',
   'Added CI/CD pipelines with embedded security scanning to 5+ of my repositories.':

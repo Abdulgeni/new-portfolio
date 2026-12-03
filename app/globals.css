@@ -38,21 +38,21 @@
  * Arabic and Amharic put their own script first; Latin letters fall through to the usual fonts.
  */
 :root {
-  --stack-display: var(--font-cormorant, "Cormorant Garamond"), var(--font-cormorant-ext, "Cormorant Garamond"), Georgia, "Times New Roman", serif;
-  --stack-sans: var(--font-jakarta, "Plus Jakarta Sans"), var(--font-jakarta-ext, "Plus Jakarta Sans"), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --stack-mono: var(--font-jetbrains, "JetBrains Mono"), var(--font-jetbrains-ext, "JetBrains Mono"), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --stack-display: var(--font-fraunces, "Fraunces"), var(--font-fraunces-ext, "Fraunces"), Georgia, "Times New Roman", serif;
+  --stack-sans: var(--font-manrope, "Manrope"), var(--font-manrope-ext, "Manrope"), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --stack-mono: var(--font-geist-mono, "Geist Mono"), var(--font-geist-mono-ext, "Geist Mono"), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 html[lang="ar"] {
-  --stack-display: var(--font-amiri, "Amiri"), var(--font-cormorant, "Cormorant Garamond"), Georgia, "Times New Roman", serif;
-  --stack-sans: var(--font-noto-arabic, "Noto Sans Arabic"), var(--font-jakarta, "Plus Jakarta Sans"), ui-sans-serif, system-ui, "Segoe UI", Tahoma, sans-serif;
-  --stack-mono: var(--font-noto-arabic, "Noto Sans Arabic"), var(--font-jetbrains, "JetBrains Mono"), ui-monospace, Menlo, Consolas, monospace;
+  --stack-display: var(--font-amiri, "Amiri"), var(--font-fraunces, "Fraunces"), Georgia, "Times New Roman", serif;
+  --stack-sans: var(--font-noto-arabic, "Noto Sans Arabic"), var(--font-manrope, "Manrope"), ui-sans-serif, system-ui, "Segoe UI", Tahoma, sans-serif;
+  --stack-mono: var(--font-noto-arabic, "Noto Sans Arabic"), var(--font-geist-mono, "Geist Mono"), ui-monospace, Menlo, Consolas, monospace;
 }
 
 html[lang="am"] {
-  --stack-display: var(--font-noto-serif-ethiopic, "Noto Serif Ethiopic"), var(--font-cormorant, "Cormorant Garamond"), Georgia, "Times New Roman", serif;
-  --stack-sans: var(--font-noto-ethiopic, "Noto Sans Ethiopic"), var(--font-jakarta, "Plus Jakarta Sans"), ui-sans-serif, system-ui, "Nyala", "Kefa", sans-serif;
-  --stack-mono: var(--font-noto-ethiopic, "Noto Sans Ethiopic"), var(--font-jetbrains, "JetBrains Mono"), ui-monospace, Menlo, Consolas, monospace;
+  --stack-display: var(--font-noto-serif-ethiopic, "Noto Serif Ethiopic"), var(--font-fraunces, "Fraunces"), Georgia, "Times New Roman", serif;
+  --stack-sans: var(--font-noto-ethiopic, "Noto Sans Ethiopic"), var(--font-manrope, "Manrope"), ui-sans-serif, system-ui, "Nyala", "Kefa", sans-serif;
+  --stack-mono: var(--font-noto-ethiopic, "Noto Sans Ethiopic"), var(--font-geist-mono, "Geist Mono"), ui-monospace, Menlo, Consolas, monospace;
 }
 
 /*
@@ -76,12 +76,12 @@ html[lang="am"] .font-display {
 
 /* The big home title. Words in other languages run longer, so the type is a little smaller there. */
 .hero-title {
-  font-size: clamp(3.2rem, 9.5vw, 7.5rem);
+  font-size: clamp(3rem, 8.2vw, 6.4rem);
 }
 
 html[lang="tr"] .hero-title,
 html[lang="om"] .hero-title {
-  font-size: clamp(2.8rem, 7.8vw, 6.25rem);
+  font-size: clamp(2.6rem, 6.8vw, 5.2rem);
 }
 
 html[lang="ar"] .hero-title,
@@ -1225,5 +1225,79 @@ html[dir="rtl"] .marquee-track {
   .pulse-dot,
   .gold-text {
     animation: none;
+  }
+}
+
+/* Anything that can be pressed shows the pointing hand. */
+a[href],
+button,
+summary,
+select,
+label[for],
+[role="button"],
+[role="tab"],
+[role="option"],
+[role="menuitem"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+input[type="checkbox"],
+input[type="radio"],
+input[type="range"] {
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+/* Icons: some of them move a little when the button or link around them is hovered or focused. */
+.ic-spin,
+.ic-swing,
+.ic-pop,
+.ic-lift,
+.ic-flip,
+.ic-zoom {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:is(a, button, summary, .group):is(:hover, :focus-visible) .ic-spin {
+  transform: rotate(90deg);
+}
+
+:is(a, button, summary, .group):is(:hover, :focus-visible) .ic-swing {
+  transform: rotate(-16deg);
+}
+
+:is(a, button, summary, .group):is(:hover, :focus-visible) .ic-pop {
+  transform: scale(1.16) rotate(14deg);
+}
+
+:is(a, button, summary, .group):is(:hover, :focus-visible) .ic-lift {
+  transform: translate(1.5px, -1.5px);
+}
+
+:is(a, button, summary, .group):is(:hover, :focus-visible) .ic-flip {
+  transform: scaleX(0.35);
+}
+
+:is(a, button, summary, .group):is(:hover, :focus-visible) .ic-zoom {
+  transform: scale(1.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ic-spin,
+  .ic-swing,
+  .ic-pop,
+  .ic-lift,
+  .ic-flip,
+  .ic-zoom {
+    transition: none;
+    transform: none !important;
   }
 }

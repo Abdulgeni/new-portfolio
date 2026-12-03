@@ -6,6 +6,7 @@ import { getMessages } from '@/i18n/messages';
 import { fill } from '@/i18n/messages/shared';
 import { PRIMARY_NAV, SECONDARY_NAV } from '@/lib/nav';
 import { getSiteData } from '@/lib/site-data';
+import { IconGithub, IconLinkedin, IconMail } from './icons';
 import { Container, Eyebrow } from './ui';
 
 const YEAR = new Date().getFullYear();
@@ -62,8 +63,9 @@ export function Footer({ lang }: { lang: Locale }) {
                 href={site.links.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block py-1 text-muted transition hover:text-fg"
+                className="group inline-flex items-center gap-2.5 py-1 text-muted transition hover:text-fg"
               >
+                <IconGithub className="h-4 w-4 text-accent" />
                 GitHub
               </a>
             </li>
@@ -72,16 +74,18 @@ export function Footer({ lang }: { lang: Locale }) {
                 href={site.links.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block py-1 text-muted transition hover:text-fg"
+                className="group inline-flex items-center gap-2.5 py-1 text-muted transition hover:text-fg"
               >
+                <IconLinkedin className="h-4 w-4 text-accent" />
                 LinkedIn
               </a>
             </li>
             <li>
               <a
                 href={`mailto:${site.contact.email}`}
-                className="inline-block py-1 text-muted transition hover:text-fg"
+                className="group inline-flex items-center gap-2.5 py-1 text-muted transition hover:text-fg"
               >
+                <IconMail className="h-4 w-4 text-accent" />
                 {site.contact.email}
               </a>
             </li>

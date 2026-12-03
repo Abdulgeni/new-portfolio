@@ -18,8 +18,9 @@ test('sanitize resolves every token and removes internal metadata', () => {
   const site = sanitizeSiteData(clone());
   assert.equal('_meta' in site, false);
   assert.equal(JSON.stringify(site).includes('{{'), false);
-  assert.match(site.summary.long, /44 public repositories/);
-  assert.match(site.summary.long, /20 live deployments/);
+  const counts = clone().verifiedCounts;
+  assert.match(site.summary.long, new RegExp(`${counts.publicRepos} public repositories`));
+  assert.match(site.summary.long, new RegExp(`${counts.liveDeployments} live deployments`));
 });
 
 test('sanitize hides the phone unless phoneShowOnSite is true', () => {

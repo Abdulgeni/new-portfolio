@@ -12,7 +12,7 @@ test('the resume carries the verified content and nothing private', () => {
   assert.equal(resume.name, 'Abdulgeni Abdulaziz');
   assert.equal(resume.title, 'Full Stack AI Engineer');
   assert.equal(resume.email, 'abdulgeniabdulaziz@gmail.com');
-  assert.match(resume.summary, /44 public repositories/);
+  assert.match(resume.summary, new RegExp(`${site().verifiedCounts.publicRepos} public repositories`));
   assert.equal(resume.experience.length, 3);
   assert.equal(resume.skills.length, 9);
   assert.equal(resume.languages.length, 5);

@@ -70,6 +70,6 @@ test('a live repository count flows into the text, while the verified record sta
   const live = sanitizeSiteData(raw(), { publicRepos: 47 });
   assert.match(live.summary.long, /47 public repositories/);
   assert.match(live.experience[0].highlights[0], /Built 47 public repositories/);
-  assert.equal(live.verifiedCounts.publicRepos, 44);
-  assert.match(sanitizeSiteData(raw()).summary.long, /44 public repositories/);
+  assert.equal(live.verifiedCounts.publicRepos, raw().verifiedCounts.publicRepos);
+  assert.match(sanitizeSiteData(raw()).summary.long, new RegExp(`${raw().verifiedCounts.publicRepos} public repositories`));
 });

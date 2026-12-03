@@ -34,11 +34,11 @@
     "long": "Full Stack AI Engineer, self-taught and building since 2023, with {{publicRepos}} public repositories and {{liveDeployments}} live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish."
   },
   "verifiedCounts": {
-    "publicRepos": 44,
-    "liveDeployments": 20,
-    "asOf": "2026-11-16",
-    "source": "owner-confirmed",
-    "note": "Prefer the live GitHub value for publicRepos. liveDeployments cannot be fetched, so update it by hand when it changes."
+    "publicRepos": 50,
+    "liveDeployments": 10,
+    "asOf": "2026-12-03",
+    "source": "publicRepos checked against the GitHub API on 2026-12-03; liveDeployments confirmed by the owner on 2026-12-03",
+    "note": "Prefer the live GitHub value for publicRepos. liveDeployments is the number of separate live sites, 10 as confirmed by the owner on 2026-12-03, counting deployments built from private repositories. 8 of them were also checked directly and answered 200. Update it by hand when it changes."
   },
   "githubStats": {
     "username": "Abdulgeni",
@@ -189,7 +189,7 @@
       ],
       "summary": "Self-directed product engineering and open source.",
       "highlights": [
-        "Built {{publicRepos}} public repositories since 2023, {{liveDeployments}} of them deployed with live links: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.",
+        "Built {{publicRepos}} public repositories since 2023 and shipped {{liveDeployments}} live deployments: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.",
         "Engineer for correctness: atomic quota metering, SSRF-hardened fetching, idempotent payment webhooks, zero-trust service authentication, and test suites of 270 to 480+ tests on flagship security and mobile projects.",
         "Added CI/CD pipelines with embedded security scanning to 5+ of my repositories.",
         "Designed AI agents and automations: RAG assistants, an MCP server, a pull-request review bot, and n8n workflows connecting GitHub, Slack, Gmail and Airtable."

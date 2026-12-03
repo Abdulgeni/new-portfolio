@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { CountUp } from '@/components/CountUp';
 import { HeroGlobe } from '@/components/HeroGlobe';
 import { HeroStage } from '@/components/HeroStage';
-import { IconArrowRight } from '@/components/icons';
+import { IconArrowRight, IconPin } from '@/components/icons';
 import { GitHubSection } from '@/components/home/GitHubSection';
 import { Marquee } from '@/components/Marquee';
 import { SpotlightGrid } from '@/components/SpotlightGrid';
@@ -117,7 +117,8 @@ export function HomeView({
               </ButtonLink>
             </div>
 
-            <p {...location.attrs} className="rise rise-5 mt-8 text-sm text-muted">
+            <p {...location.attrs} className="rise rise-5 mt-8 flex items-center gap-2 text-sm text-muted">
+              <IconPin className="h-4 w-4 shrink-0 text-accent" />
               {fill('{location} · {timezone}', { location: location.text, timezone: site.personalInfo.timezone }, rtl)}
             </p>
           </div>

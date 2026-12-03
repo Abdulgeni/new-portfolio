@@ -55,8 +55,8 @@ export const am: Glossary = {
   '15 parallel requests against a 10-credit limit yield exactly 10': '15 ትይዩ ጥያቄዎች በ10 ክሬዲት ገደብ ላይ ሲላኩ ልክ 10 ይሰጣሉ',
   '296 across 37 suites': 'በ37 ስብስቦች 296',
   '483 passing, 7 skipped': '483 አልፈዋል፣ 7 ተዘልለዋል',
-  'Full Stack AI Engineer, self-taught and building since 2023, with 44 public repositories and 20 live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish.':
-    'የሰው ሰራሽ አስተውሎት Full Stack መሐንዲስ፣ ራሴን ያስተማርኩና ከ2023 ጀምሮ እየገነባሁ ነው። RAG ሲስተሞችን፣ LLM ወኪሎችን፣ MCP አገልጋዮችን፣ ሙሉ-ስታክ SaaS፣ የሞባይል መተግበሪያዎችንና የደህንነት መሣሪያዎችን የሚሸፍኑ 44 ይፋዊ ማከማቻዎችና 20 የቀጥታ ስርጭቶች አሉኝ። ለትክክለኛነት እሠራለሁ፦ አቶሚክ የኮታ መለካት፣ የተጠናከሩ ግብዓቶች፣ ደግመው የማይደገሙ (idempotent) ክፍያዎች፣ እና በዋና ፕሮጀክቶች ላይ ከ270 እስከ 480+ ፈተናዎች ያሏቸው አውቶማቲክ የፈተና ስብስቦች። ቀደም ሲል በPostwork AI የሰው ሰራሽ አስተውሎት አሰልጣኝና የኮድ ጥራት ባለሙያ፣ እንዲሁም በGoldenAge Technology ባለ8-ሞዱል የሥራ አመራር መድረክ ያስረከቡ 7 ተማሪ ሠልጣኞች ቀደምት አስተባባሪ ነበርኩ። እንግሊዝኛ፣ አረብኛና ቱርክኛ አቀላጥፌ እናገራለሁ።',
+  'Full Stack AI Engineer, self-taught and building since 2023, with 50 public repositories and 10 live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish.':
+    'የሰው ሰራሽ አስተውሎት Full Stack መሐንዲስ፣ ራሴን ያስተማርኩና ከ2023 ጀምሮ እየገነባሁ ነው። RAG ሲስተሞችን፣ LLM ወኪሎችን፣ MCP አገልጋዮችን፣ ሙሉ-ስታክ SaaS፣ የሞባይል መተግበሪያዎችንና የደህንነት መሣሪያዎችን የሚሸፍኑ 50 ይፋዊ ማከማቻዎችና 10 የቀጥታ ስርጭቶች አሉኝ። ለትክክለኛነት እሠራለሁ፦ አቶሚክ የኮታ መለካት፣ የተጠናከሩ ግብዓቶች፣ ደግመው የማይደገሙ (idempotent) ክፍያዎች፣ እና በዋና ፕሮጀክቶች ላይ ከ270 እስከ 480+ ፈተናዎች ያሏቸው አውቶማቲክ የፈተና ስብስቦች። ቀደም ሲል በPostwork AI የሰው ሰራሽ አስተውሎት አሰልጣኝና የኮድ ጥራት ባለሙያ፣ እንዲሁም በGoldenAge Technology ባለ8-ሞዱል የሥራ አመራር መድረክ ያስረከቡ 7 ተማሪ ሠልጣኞች ቀደምት አስተባባሪ ነበርኩ። እንግሊዝኛ፣ አረብኛና ቱርክኛ አቀላጥፌ እናገራለሁ።',
   'freelance contract':
     'የነፃ ሥራ ውል',
   'hourly':
@@ -97,8 +97,8 @@ export const am: Glossary = {
     'በርቀት',
   'Self-directed product engineering and open source.':
     'በራስ የሚመራ የምርት ምህንድስናና ክፍት ምንጭ።',
-  'Built 44 public repositories since 2023, 20 of them deployed with live links: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.':
-    'ከ2023 ጀምሮ 44 ይፋዊ ማከማቻዎችን ገንብቻለሁ፤ ከእነዚህ ውስጥ 20ዎቹ በቀጥታ አገናኞች ተሰማርተዋል፦ RAG ሲስተሞች፣ LLM ወኪሎች፣ MCP አገልጋዮች፣ ሙሉ-ስታክ SaaS፣ የሞባይል መተግበሪያዎችና የደህንነት መሣሪያዎች።',
+  'Built 50 public repositories since 2023 and shipped 10 live deployments: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.':
+    'ከ2023 ጀምሮ 50 ይፋዊ ማከማቻዎችን ገንብቻለሁ፤ 10 የቀጥታ ስርጭቶችንም አሰማርቻለሁ፦ RAG ሲስተሞች፣ LLM ወኪሎች፣ MCP አገልጋዮች፣ ሙሉ-ስታክ SaaS፣ የሞባይል መተግበሪያዎችና የደህንነት መሣሪያዎች።',
   'Engineer for correctness: atomic quota metering, SSRF-hardened fetching, idempotent payment webhooks, zero-trust service authentication, and test suites of 270 to 480+ tests on flagship security and mobile projects.':
     'ለትክክለኛነት እሠራለሁ፦ አቶሚክ የኮታ መለካት፣ ከSSRF የተጠናከረ ማምጣት፣ ደግመው የማይደገሙ የክፍያ ዌብሁኮች፣ ዜሮ-እምነት የአገልግሎት ማረጋገጫ፣ እና በዋና የደህንነትና የሞባይል ፕሮጀክቶች ላይ ከ270 እስከ 480+ ፈተናዎች ያሏቸው የፈተና ስብስቦች።',
   'Added CI/CD pipelines with embedded security scanning to 5+ of my repositories.':

@@ -55,8 +55,8 @@ export const tr: Glossary = {
   '15 parallel requests against a 10-credit limit yield exactly 10': '10 kredilik sınıra karşı 15 paralel istek tam olarak 10 verir',
   '296 across 37 suites': '37 takımda 296',
   '483 passing, 7 skipped': '483 geçti, 7 atlandı',
-  'Full Stack AI Engineer, self-taught and building since 2023, with 44 public repositories and 20 live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish.':
-    'Full Stack Yapay Zekâ Mühendisi; kendi kendine öğrenmiş, 2023\'ten beri üretiyor. RAG sistemleri, LLM ajanları, MCP sunucuları, uçtan uca SaaS, mobil uygulamalar ve güvenlik araçlarını kapsayan 44 herkese açık depo ve 20 canlı yayında. Doğruluk için mühendislik yapıyorum: atomik kota ölçümü, sağlamlaştırılmış girdiler, idempotent ödemeler ve amiral gemisi projelerde 270 ile 480+ arası testten oluşan otomatik test paketleri. Postwork AI\'da eski Yapay Zekâ Eğitmeni ve Kod Kalitesi Uzmanı, GoldenAge Technology\'de 8 modüllü bir operasyon platformu teslim eden 7 öğrenci stajyerin eski koordinatörü. İngilizce, Arapça ve Türkçe akıcı.',
+  'Full Stack AI Engineer, self-taught and building since 2023, with 50 public repositories and 10 live deployments spanning RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling. I engineer for correctness: atomic quota metering, hardened inputs, idempotent payments, and automated test suites of 270 to 480+ tests on flagship projects. Former AI Trainer & Code Quality Specialist at Postwork AI, and former coordinator of 7 student interns who delivered an 8-module operations platform at GoldenAge Technology. Fluent in English, Arabic and Turkish.':
+    'Full Stack Yapay Zekâ Mühendisi; kendi kendine öğrenmiş, 2023\'ten beri üretiyor. RAG sistemleri, LLM ajanları, MCP sunucuları, uçtan uca SaaS, mobil uygulamalar ve güvenlik araçlarını kapsayan 50 herkese açık depo ve 10 canlı yayında. Doğruluk için mühendislik yapıyorum: atomik kota ölçümü, sağlamlaştırılmış girdiler, idempotent ödemeler ve amiral gemisi projelerde 270 ile 480+ arası testten oluşan otomatik test paketleri. Postwork AI\'da eski Yapay Zekâ Eğitmeni ve Kod Kalitesi Uzmanı, GoldenAge Technology\'de 8 modüllü bir operasyon platformu teslim eden 7 öğrenci stajyerin eski koordinatörü. İngilizce, Arapça ve Türkçe akıcı.',
   'freelance contract':
     'serbest sözleşme',
   'hourly':
@@ -97,8 +97,8 @@ export const tr: Glossary = {
     'Uzaktan',
   'Self-directed product engineering and open source.':
     'Kendi kendine yönlendirilen ürün mühendisliği ve açık kaynak.',
-  'Built 44 public repositories since 2023, 20 of them deployed with live links: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.':
-    '2023\'ten beri 44 herkese açık depo geliştirdim, 20\'si canlı bağlantılarla yayında: RAG sistemleri, LLM ajanları, MCP sunucuları, uçtan uca SaaS, mobil uygulamalar ve güvenlik araçları.',
+  'Built 50 public repositories since 2023 and shipped 10 live deployments: RAG systems, LLM agents, MCP servers, full-stack SaaS, mobile apps and security tooling.':
+    '2023\'ten beri 50 herkese açık depo geliştirdim ve 10 canlı dağıtım yayına aldım: RAG sistemleri, LLM ajanları, MCP sunucuları, uçtan uca SaaS, mobil uygulamalar ve güvenlik araçları.',
   'Engineer for correctness: atomic quota metering, SSRF-hardened fetching, idempotent payment webhooks, zero-trust service authentication, and test suites of 270 to 480+ tests on flagship security and mobile projects.':
     'Doğruluk için mühendislik: atomik kota ölçümü, SSRF\'ye karşı sağlamlaştırılmış veri çekme, idempotent ödeme webhook\'ları, sıfır güvenli servis kimlik doğrulaması ve amiral gemisi güvenlik ve mobil projelerinde 270 ile 480+ arası testten oluşan test paketleri.',
   'Added CI/CD pipelines with embedded security scanning to 5+ of my repositories.':
