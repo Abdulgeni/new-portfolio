@@ -68,8 +68,8 @@ function run(options: { stored?: string | null; storageThrows?: boolean; prefers
 }
 
 test('init script: first visit uses the default palette and follows the device', () => {
-  assert.deepEqual(run({}), { palette: 'obsidian', mode: 'night' });
-  assert.deepEqual(run({ prefersLight: true }), { palette: 'obsidian', mode: 'day' });
+  assert.deepEqual(run({}), { palette: 'emerald', mode: 'night' });
+  assert.deepEqual(run({ prefersLight: true }), { palette: 'emerald', mode: 'day' });
 });
 
 test('init script: applies saved palette and mode before first paint', () => {
@@ -85,14 +85,20 @@ test('init script: applies saved palette and mode before first paint', () => {
 
 test('init script: ignores invalid saved values and blocked storage', () => {
   assert.deepEqual(run({ stored: '{"palette":"bogus","mode":"neon"}' }), {
-    palette: 'obsidian',
+    palette: 'emerald',
     mode: 'night',
   });
-  assert.deepEqual(run({ stored: 'garbage' }), { palette: 'obsidian', mode: 'night' });
-  assert.deepEqual(run({ storageThrows: true }), { palette: 'obsidian', mode: 'night' });
+  assert.deepEqual(run({ stored: 'garbage' }), { palette: 'emerald', mode: 'night' });
+  assert.deepEqual(run({ storageThrows: true }), { palette: 'emerald', mode: 'night' });
 });
 
 test('init script only knows palettes that exist in the theme data', () => {
   const script = buildThemeInitScript();
   for (const id of PALETTE_IDS) assert.ok(script.includes(`"${id}"`));
+});
+
+test('init script: a stored palette is ignored while automatic change is on, so every visit opens on emerald', () => {
+  assert.deepEqual(run({ stored: '{"palette":"copper","mode":"night","auto":true}' }), { palette: 'emerald', mode: 'night' });
+  assert.deepEqual(run({ stored: '{"palette":"obsidian","mode":"day"}' }), { palette: 'emerald', mode: 'day' });
+  assert.deepEqual(run({ stored: '{"palette":"copper","mode":"night","auto":false}' }), { palette: 'copper', mode: 'night' });
 });

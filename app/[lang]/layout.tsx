@@ -55,8 +55,8 @@ export async function generateMetadata({ params }: Pick<LayoutProps, 'params'>):
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#0A1020' },
-    { media: '(prefers-color-scheme: light)', color: '#FBF8F1' },
+    { media: '(prefers-color-scheme: dark)', color: '#06130F' },
+    { media: '(prefers-color-scheme: light)', color: '#F3FAF6' },
   ],
   colorScheme: 'dark light',
 };
@@ -71,7 +71,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
       lang={lang}
       dir={dirOf(lang)}
       className={fontClassNames}
-      data-palette="obsidian"
+      data-palette="emerald"
       data-mode="night"
       suppressHydrationWarning
     >

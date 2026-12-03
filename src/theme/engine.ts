@@ -14,7 +14,8 @@ export interface Settings {
   auto: boolean;
 }
 
-export const DEFAULT_SETTINGS: Settings = { palette: 'obsidian', mode: 'system', auto: true };
+/** A visitor who has not switched automatic change off always starts on the first palette (emerald). */
+export const DEFAULT_SETTINGS: Settings = { palette: 'emerald', mode: 'system', auto: true };
 
 export function isPaletteId(value: unknown): value is PaletteId {
   return typeof value === 'string' && (PALETTE_IDS as readonly string[]).includes(value);
@@ -44,10 +45,13 @@ export function parseSettings(raw: string | null | undefined): Settings {
   try {
     const value = JSON.parse(raw) as Record<string, unknown> | null;
     if (!value || typeof value !== 'object') return DEFAULT_SETTINGS;
+    const auto = typeof value.auto === 'boolean' ? value.auto : DEFAULT_SETTINGS.auto;
     return {
-      palette: isPaletteId(value.palette) ? value.palette : DEFAULT_SETTINGS.palette,
+      // While colors change on their own, every visit starts from the default palette.
+      // A saved palette only counts when the visitor turned automatic change off.
+      palette: !auto && isPaletteId(value.palette) ? value.palette : DEFAULT_SETTINGS.palette,
       mode: isMode(value.mode) ? value.mode : DEFAULT_SETTINGS.mode,
-      auto: typeof value.auto === 'boolean' ? value.auto : DEFAULT_SETTINGS.auto,
+      auto,
     };
   } catch {
     return DEFAULT_SETTINGS;

@@ -49,7 +49,7 @@ export function buildThemeInitScript(): string {
     'var d=document.documentElement;' +
     `var ids=${ids};var s={};` +
     `try{s=JSON.parse(localStorage.getItem(${key})||"{}")||{}}catch(e){}` +
-    `var p=ids.indexOf(s.palette)>-1?s.palette:${defaultPalette};` +
+    `var p=(s.auto===false&&ids.indexOf(s.palette)>-1)?s.palette:${defaultPalette};` +
     `var m=(s.mode==="night"||s.mode==="day"||s.mode==="system")?s.mode:${defaultMode};` +
     'if(m==="system"){m=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches)?"day":"night"}' +
     'd.setAttribute("data-palette",p);d.setAttribute("data-mode",m)' +

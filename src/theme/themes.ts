@@ -1,4 +1,4 @@
-export const PALETTE_IDS = ['obsidian', 'emerald', 'sapphire', 'amethyst', 'copper'] as const;
+export const PALETTE_IDS = ['emerald', 'obsidian', 'sapphire', 'amethyst', 'copper'] as const;
 export type PaletteId = (typeof PALETTE_IDS)[number];
 
 export const THEME_MODES = ['night', 'day'] as const;
@@ -32,39 +32,11 @@ const DAY_LINE = 'rgba(20, 20, 40, 0.12)';
 const NIGHT_DANGER = '#FCA5A5';
 const DAY_DANGER = '#B91C1C';
 
-/** Every text and background pair below is checked against WCAG AA in themes.test.ts. */
+/**
+ * Every text and background pair below is checked against WCAG AA in themes.test.ts.
+ * The first palette is the one a visitor sees when the site opens.
+ */
 export const PALETTES: readonly Palette[] = [
-  {
-    id: 'obsidian',
-    name: 'Obsidian Gold',
-    tagline: 'Deep navy and burnished gold',
-    night: {
-      bg: '#0A1020',
-      surface: '#111A30',
-      surfaceStrong: '#172342',
-      fg: '#F3EFE6',
-      muted: '#A3ACC2',
-      accent: '#E0B25A',
-      accentContrast: '#1A1305',
-      line: NIGHT_LINE,
-      danger: NIGHT_DANGER,
-      glowA: '#E0B25A',
-      glowB: '#4F5BD5',
-    },
-    day: {
-      bg: '#FBF8F1',
-      surface: '#FFFFFF',
-      surfaceStrong: '#F2ECDD',
-      fg: '#1A1A24',
-      muted: '#5B6074',
-      accent: '#8A6414',
-      accentContrast: '#FFFFFF',
-      line: DAY_LINE,
-      danger: DAY_DANGER,
-      glowA: '#E8B54A',
-      glowB: '#7C8BFF',
-    },
-  },
   {
     id: 'emerald',
     name: 'Emerald Reserve',
@@ -94,6 +66,37 @@ export const PALETTES: readonly Palette[] = [
       danger: DAY_DANGER,
       glowA: '#4FD6A0',
       glowB: '#5AA9F0',
+    },
+  },
+  {
+    id: 'obsidian',
+    name: 'Obsidian Gold',
+    tagline: 'Deep navy and burnished gold',
+    night: {
+      bg: '#0A1020',
+      surface: '#111A30',
+      surfaceStrong: '#172342',
+      fg: '#F3EFE6',
+      muted: '#A3ACC2',
+      accent: '#E0B25A',
+      accentContrast: '#1A1305',
+      line: NIGHT_LINE,
+      danger: NIGHT_DANGER,
+      glowA: '#E0B25A',
+      glowB: '#4F5BD5',
+    },
+    day: {
+      bg: '#FBF8F1',
+      surface: '#FFFFFF',
+      surfaceStrong: '#F2ECDD',
+      fg: '#1A1A24',
+      muted: '#5B6074',
+      accent: '#8A6414',
+      accentContrast: '#FFFFFF',
+      line: DAY_LINE,
+      danger: DAY_DANGER,
+      glowA: '#E8B54A',
+      glowB: '#7C8BFF',
     },
   },
   {

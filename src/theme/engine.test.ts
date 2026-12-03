@@ -71,3 +71,11 @@ test('type guards', () => {
   assert.equal(isMode('system'), true);
   assert.equal(isMode('auto'), false);
 });
+
+test('the first palette is emerald, and a saved palette only counts when automatic change is off', () => {
+  assert.equal(DEFAULT_SETTINGS.palette, 'emerald');
+  assert.equal(PALETTE_IDS[0], 'emerald');
+  assert.equal(parseSettings('{"palette":"copper","auto":true}').palette, 'emerald');
+  assert.equal(parseSettings('{"palette":"copper"}').palette, 'emerald');
+  assert.equal(parseSettings('{"palette":"copper","auto":false}').palette, 'copper');
+});
