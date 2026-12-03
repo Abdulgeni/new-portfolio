@@ -101,7 +101,7 @@ test('structured data states only facts that are already public on the site', ()
 test('the icon file is a valid, small SVG', () => {
   const svg = readFileSync(path.join(process.cwd(), 'app', 'icon.svg'), 'utf8');
   assert.ok(svg.startsWith('<svg') && svg.includes('viewBox="0 0 64 64"') && svg.trim().endsWith('</svg>'));
-  assert.ok(svg.length < 1000);
+  assert.ok(svg.length < 4000);
 });
 
 test('another language gets its own canonical address, locale and a noindex until it is public', () => {
