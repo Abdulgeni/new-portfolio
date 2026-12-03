@@ -1,3 +1,4 @@
+import { CountUp } from '@/components/CountUp';
 import { Container, SectionHeading } from '@/components/ui';
 import { IconArrowUpRight } from '@/components/icons';
 import { dirOf, type Locale } from '@/i18n/config';
@@ -35,12 +36,12 @@ export function GitHubSection({ live, lang }: { live: GitHubLive; lang: Locale }
         <dl className="reveal mt-10 grid divide-y divide-line overflow-hidden rounded-3xl border border-line bg-surface/60 backdrop-blur sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           <div className="px-8 py-6">
             <dt className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted">{h.liveFollowers}</dt>
-            <dd className="mt-2 font-display text-5xl font-medium text-accent">{live.followers}</dd>
+            <dd className="mt-2 font-display text-5xl font-medium text-accent"><CountUp value={live.followers} /></dd>
           </div>
           {live.complete ? (
             <div className="px-8 py-6">
               <dt className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted">{h.liveStars}</dt>
-              <dd className="mt-2 font-display text-5xl font-medium text-accent">{live.stars}</dd>
+              <dd className="mt-2 font-display text-5xl font-medium text-accent"><CountUp value={live.stars} /></dd>
             </div>
           ) : null}
           {live.complete && live.languages.length > 0 ? (

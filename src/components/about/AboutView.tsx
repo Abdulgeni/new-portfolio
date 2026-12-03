@@ -67,7 +67,6 @@ export function AboutView({
               src={portraitSrc}
               alt={fill(a.portraitAlt, { name: site.personalInfo.name })}
               monogramAlt={fill(a.monogramAlt, { name: site.personalInfo.name })}
-              note={a.portraitNote}
             />
           </div>
         </Container>

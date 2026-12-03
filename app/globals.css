@@ -218,18 +218,6 @@ main:focus {
   animation: drift-b 38s ease-in-out infinite alternate;
 }
 
-.fx-grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(var(--line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line) 1px, transparent 1px);
-  background-size: 72px 72px;
-  opacity: 0.45;
-  mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%);
-  -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%);
-}
-
 @keyframes drift-a {
   to {
     transform: translate(-6rem, 5rem) scale(1.12);
@@ -239,6 +227,751 @@ main:focus {
 @keyframes drift-b {
   to {
     transform: translate(7rem, -4rem) scale(1.1);
+  }
+}
+
+/* Living background: aurora clouds, a slow beam, drifting stars (drawn in BackgroundFX) and a pointer glow. */
+.fx-orb-c {
+  top: 36%;
+  left: 40%;
+  width: 30rem;
+  height: 30rem;
+  background: var(--accent);
+  opacity: 0.1;
+  animation: drift-c 44s ease-in-out infinite alternate;
+}
+
+@keyframes drift-c {
+  to {
+    transform: translate(-11rem, -7rem) scale(1.28);
+  }
+}
+
+.fx-beam {
+  position: absolute;
+  left: 50%;
+  top: -34%;
+  width: 150vmax;
+  height: 150vmax;
+  margin-left: -75vmax;
+  background: conic-gradient(
+    from 0deg at 50% 50%,
+    transparent 0deg,
+    color-mix(in srgb, var(--glow-a) 13%, transparent) 26deg,
+    transparent 64deg,
+    transparent 180deg,
+    color-mix(in srgb, var(--glow-b) 12%, transparent) 212deg,
+    transparent 252deg,
+    transparent 360deg
+  );
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 0%, transparent 60%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 0%, transparent 60%);
+  animation: beam 80s linear infinite;
+  will-change: transform;
+}
+
+@keyframes beam {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+html[data-mode="day"] .fx-beam {
+  opacity: 0.5;
+}
+
+html[data-mode="day"] .fx-pointer {
+  background: radial-gradient(circle, color-mix(in srgb, var(--glow-a) 24%, transparent), transparent 62%);
+}
+
+@media (max-width: 767px) {
+  .fx-beam {
+    display: none;
+  }
+}
+
+.fx-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.fx-pointer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 560px;
+  height: 560px;
+  margin: -280px 0 0 -280px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 20%, transparent), transparent 62%);
+  opacity: 0;
+  transition: opacity 0.7s ease;
+  will-change: transform;
+}
+
+/* Cursor ring and click burst. */
+.cursor-ring,
+.cursor-dot {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+}
+
+.cursor-ring {
+  width: 38px;
+  height: 38px;
+  margin: -19px 0 0 -19px;
+  border: 1.5px solid color-mix(in srgb, var(--accent) 70%, transparent);
+  border-radius: 9999px;
+  transition:
+    width 0.25s ease,
+    height 0.25s ease,
+    margin 0.25s ease,
+    background-color 0.25s ease,
+    opacity 0.3s ease;
+}
+
+.cursor-ring[data-hot="1"] {
+  width: 68px;
+  height: 68px;
+  margin: -34px 0 0 -34px;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 9999px;
+  background: var(--accent);
+  transition: opacity 0.3s ease;
+}
+
+.has-cursor-fx .cursor-ring,
+.has-cursor-fx .cursor-dot {
+  opacity: 1;
+}
+
+.click-burst {
+  position: fixed;
+  z-index: 9997;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.click-burst::before {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 9999px;
+  border: 2px solid var(--accent);
+  animation: burst-ring 0.7s ease-out forwards;
+}
+
+.click-burst span {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  margin: -2.5px 0 0 -2.5px;
+  border-radius: 9999px;
+  background: var(--accent);
+  animation: burst-spark 0.7s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+
+@keyframes burst-ring {
+  to {
+    transform: scale(5);
+    opacity: 0;
+  }
+}
+
+@keyframes burst-spark {
+  from {
+    transform: rotate(var(--a)) translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: rotate(var(--a)) translateX(var(--d));
+    opacity: 0;
+  }
+}
+
+/* The hidden surprise. */
+.egg-toast {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 2rem;
+  z-index: 9999;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  margin-inline: auto;
+  padding: 0.85rem 1.5rem;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: var(--fg);
+  font-size: 0.9rem;
+  box-shadow: 0 20px 60px -20px var(--accent);
+  animation:
+    toast-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both,
+    toast-out 0.5s ease-in 4.2s forwards;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+}
+
+@keyframes toast-out {
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-orb-c,
+  .fx-beam,
+  .egg-toast {
+    animation: none;
+  }
+
+  .cursor-ring,
+  .cursor-dot,
+  .click-burst {
+    display: none;
+  }
+}
+
+/* Project cover art: a lit stage, and small pictures that move only while they are on screen. */
+.cv-stage {
+  --cv-b: color-mix(in srgb, var(--glow-b) 78%, var(--fg) 22%);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(60% 70% at var(--cv-x1, 20%) var(--cv-y1, 20%), color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
+    radial-gradient(55% 65% at var(--cv-x2, 80%) var(--cv-y2, 80%), color-mix(in srgb, var(--glow-b) 24%, transparent), transparent 72%),
+    var(--surface-strong);
+}
+
+.cv-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 38%, color-mix(in srgb, var(--fg) 14%, transparent) 50%, transparent 62%);
+  transform: translateX(-120%);
+  transition: transform 0.9s ease;
+}
+
+.group:hover .cv-stage::after,
+.cv-stage:hover::after {
+  transform: translateX(120%);
+}
+
+.cv-art {
+  position: relative;
+  z-index: 0;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.group:hover .cv-art {
+  transform: scale(1.05);
+}
+
+.cv-b {
+  color: var(--cv-b);
+}
+
+.cv-flow {
+  stroke-dasharray: 4 7;
+}
+
+.cv-glint {
+  fill-opacity: 0.06;
+}
+
+/* Only the pieces that move turn around their own middle. A shape that carries its own transform keeps it. */
+.cv-stage svg [class*="cv-"] {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cv-stage[data-live="1"] .cv-twinkle {
+    animation: cv-twinkle 3.6s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-float {
+    animation: cv-float 6s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-spin {
+    animation: cv-spin 60s linear infinite;
+  }
+  .cv-stage[data-live="1"] .cv-spin-r {
+    animation: cv-spin 60s linear infinite reverse;
+  }
+  .cv-stage[data-live="1"] .cv-pulse {
+    animation: cv-pulse 3s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-ping {
+    animation: cv-ping 2.8s ease-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-flow {
+    animation: cv-flow 1.6s linear infinite;
+  }
+  .cv-stage[data-live="1"] .cv-scan {
+    animation: cv-scan 3.8s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-scan-y {
+    animation: cv-scan-y 4.2s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-bar {
+    animation: cv-bar 1.3s ease-in-out infinite alternate;
+  }
+  .cv-stage[data-live="1"] .cv-pop {
+    animation: cv-pop 7.2s ease-in-out infinite backwards;
+  }
+  .cv-stage[data-live="1"] .cv-blink {
+    animation: cv-blink 1.1s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-blink-slow,
+  .cv-stage[data-live="1"] .cv-fixme {
+    animation: cv-blink 2.2s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-bad {
+    animation: cv-bad 1.4s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-sway {
+    animation: cv-sway 2.8s ease-in-out infinite alternate;
+  }
+  .cv-stage[data-live="1"] .cv-glint {
+    animation: cv-glint 4.2s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-state {
+    animation: cv-state 6s linear infinite;
+  }
+  .cv-stage[data-live="1"] .cv-token {
+    animation: cv-token 6s linear infinite;
+  }
+  .cv-stage[data-live="1"] .cv-look {
+    animation: cv-look 5.5s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-trace {
+    stroke-dasharray: 100;
+    animation: cv-trace 4.4s linear infinite;
+  }
+  .cv-stage[data-live="1"] .cv-ring {
+    animation: cv-breathe 4s ease-in-out infinite alternate;
+  }
+  .cv-stage[data-live="1"] .cv-plug {
+    animation: cv-plug 3.4s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-lens {
+    animation: cv-lens 6s ease-in-out infinite;
+  }
+  .cv-stage[data-live="1"] .cv-cell {
+    animation: cv-cell 5.4s ease-in-out infinite backwards;
+  }
+  .cv-stage[data-live="1"] .cv-type {
+    transform-origin: left center;
+    animation: cv-type 5.4s ease-in-out infinite backwards;
+  }
+  .cv-stage[data-live="1"] .cv-post {
+    animation: cv-post 6.4s ease-in-out infinite backwards;
+  }
+}
+
+@keyframes cv-twinkle {
+  0%,
+  100% {
+    opacity: 0.12;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+@keyframes cv-float {
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes cv-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cv-pulse {
+  0%,
+  100% {
+    transform: scale(0.75);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+}
+
+@keyframes cv-ping {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+@keyframes cv-flow {
+  to {
+    stroke-dashoffset: -22;
+  }
+}
+
+@keyframes cv-scan {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(152px);
+    opacity: 0;
+  }
+}
+
+@keyframes cv-scan-y {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(118px);
+    opacity: 1;
+  }
+}
+
+@keyframes cv-bar {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1.25);
+  }
+}
+
+@keyframes cv-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.94);
+  }
+  8%,
+  78% {
+    opacity: 1;
+    transform: none;
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes cv-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+@keyframes cv-bad {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes cv-sway {
+  from {
+    transform: rotate(-9deg);
+  }
+  to {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes cv-glint {
+  0%,
+  100% {
+    fill-opacity: 0.05;
+  }
+  50% {
+    fill-opacity: 0.42;
+  }
+}
+
+@keyframes cv-state {
+  0%,
+  12% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  24%,
+  92% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes cv-token {
+  0% {
+    transform: translate(0, 0);
+  }
+  16.66% {
+    transform: translate(120px, 0);
+  }
+  33.33% {
+    transform: translate(240px, 0);
+  }
+  50% {
+    transform: translate(240px, 88px);
+  }
+  66.66% {
+    transform: translate(120px, 88px);
+  }
+  83.33% {
+    transform: translate(0, 88px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes cv-look {
+  0%,
+  100% {
+    transform: translate(-11px, 0);
+  }
+  40% {
+    transform: translate(11px, -4px);
+  }
+  70% {
+    transform: translate(4px, 4px);
+  }
+}
+
+@keyframes cv-trace {
+  0% {
+    stroke-dashoffset: 100;
+  }
+  65%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes cv-breathe {
+  from {
+    transform: scale(0.97);
+  }
+  to {
+    transform: scale(1.04);
+  }
+}
+
+@keyframes cv-plug {
+  0%,
+  18%,
+  100% {
+    transform: translateX(0);
+  }
+  45%,
+  72% {
+    transform: translateX(12px);
+  }
+}
+
+@keyframes cv-lens {
+  0%,
+  100% {
+    transform: translate(-96px, 6px);
+  }
+  50% {
+    transform: translate(-30px, -8px);
+  }
+}
+
+@keyframes cv-cell {
+  0% {
+    opacity: 0.12;
+    transform: scale(0.88);
+  }
+  10%,
+  84% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0.12;
+  }
+}
+
+@keyframes cv-type {
+  0% {
+    transform: scaleX(0);
+  }
+  22%,
+  86% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes cv-post {
+  0% {
+    opacity: 0;
+    transform: translateX(34px);
+  }
+  12%,
+  76% {
+    opacity: 1;
+    transform: none;
+  }
+  94%,
+  100% {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+}
+
+/* Quick menu (Ctrl+K), the leaning hero crystal, and shiny buttons. */
+.pal-backdrop {
+  animation: pal-fade 0.2s ease-out both;
+}
+
+.pal-panel {
+  animation: pal-rise 0.26s cubic-bezier(0.2, 0.85, 0.25, 1) both;
+}
+
+.pal-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.7;
+}
+
+@keyframes pal-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes pal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+}
+
+.hero-tilt {
+  position: relative;
+  transform: perspective(900px) rotateX(var(--hs-rx, 0deg)) rotateY(var(--hs-ry, 0deg));
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: transform;
+}
+
+.hero-tilt[data-hover="1"] {
+  transition: transform 0.12s linear;
+}
+
+.hero-glare {
+  position: absolute;
+  inset: 12%;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--hs-gx, 50%) var(--hs-gy, 50%), color-mix(in srgb, var(--fg) 18%, transparent), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  mix-blend-mode: soft-light;
+}
+
+.hero-tilt[data-hover="1"] .hero-glare {
+  opacity: 1;
+}
+
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 32%, rgba(255, 255, 255, 0.5) 50%, transparent 68%);
+  transform: translateX(-130%);
+}
+
+.btn-shine:hover::after,
+.btn-shine:focus-visible::after {
+  transform: translateX(130%);
+  transition: transform 0.75s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pal-backdrop,
+  .pal-panel {
+    animation: none;
+  }
+
+  .hero-tilt,
+  .hero-tilt[data-hover="1"] {
+    transform: none;
+    transition: none;
+  }
+
+  .btn-shine::after {
+    display: none;
   }
 }
 

@@ -7,6 +7,7 @@ export function clientMessages(messages: Messages) {
     nav: messages.nav,
     language: messages.language,
     palette: messages.palette,
+    fx: messages.fx,
     notFound: messages.notFound,
     error: messages.error,
     contact: messages.contact,

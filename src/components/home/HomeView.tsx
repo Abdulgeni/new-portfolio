@@ -1,10 +1,13 @@
 import Link from 'next/link';
-import { HeroOrnament } from '@/components/HeroOrnament';
+import { CountUp } from '@/components/CountUp';
+import { HeroGlobe } from '@/components/HeroGlobe';
+import { HeroStage } from '@/components/HeroStage';
 import { IconArrowRight } from '@/components/icons';
 import { GitHubSection } from '@/components/home/GitHubSection';
 import { Marquee } from '@/components/Marquee';
 import { SpotlightGrid } from '@/components/SpotlightGrid';
 import { ButtonLink, Container, Eyebrow, SectionHeading, StatusBadge } from '@/components/ui';
+import { ProjectCover } from '@/components/work/ProjectCover';
 import { dirOf, localePath, type Locale } from '@/i18n/config';
 import { Accent } from '@/i18n/Accent';
 import { Data } from '@/i18n/Data';
@@ -119,12 +122,12 @@ export function HomeView({
             </p>
           </div>
 
-          <div className="rise rise-3 relative mx-auto aspect-square w-full max-w-md">
+          <HeroStage className="rise rise-3 relative mx-auto aspect-square w-full max-w-md">
             <div aria-hidden="true" className="absolute inset-10 rounded-full bg-accent/15 blur-3xl" />
             <div className="crystal-float relative h-full w-full">
-              <HeroOrnament />
+              <HeroGlobe label={location.text.split(/[,\u060c]/)[0].trim()} />
             </div>
-          </div>
+          </HeroStage>
         </Container>
       </section>
 
@@ -135,7 +138,7 @@ export function HomeView({
               <dt className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted">
                 {h.repos}
               </dt>
-              <dd className="mt-2 font-display text-6xl font-medium text-accent">{stats.publicRepos}</dd>
+              <dd className="mt-2 font-display text-6xl font-medium text-accent"><CountUp value={stats.publicRepos} /></dd>
               {stats.repoSource === 'github' ? (
                 <p className="mt-2 inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
                   <span aria-hidden="true" className="pulse-dot h-1.5 w-1.5 rounded-full bg-accent" />
@@ -147,7 +150,7 @@ export function HomeView({
               <dt className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted">
                 {h.deployments}
               </dt>
-              <dd className="mt-2 font-display text-6xl font-medium text-accent">{stats.liveDeployments}</dd>
+              <dd className="mt-2 font-display text-6xl font-medium text-accent"><CountUp value={stats.liveDeployments} /></dd>
             </div>
             {buildingSince ? (
               <div className="px-8 py-7">
@@ -185,48 +188,55 @@ export function HomeView({
                 <Link
                   href={lp(`/work/${project.id}`)}
                   data-spotlight=""
-                  className="spotlight group flex h-full flex-col rounded-3xl border border-line bg-surface/60 p-6 backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-accent/50"
+                  className="spotlight group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface/60 backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-accent/50"
                 >
-                  <div className="flex items-start justify-between gap-3">
-                    <Data
-                      lang={lang}
-                      text={project.category}
-                      as="p"
-                      className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted"
-                    />
-                    <StatusBadge status={project.status} label={m.status[project.status]} />
-                  </div>
-                  <h3 className="mt-5 font-display text-3xl font-medium" lang="en">
-                    {project.name}
-                  </h3>
-                  <Data
-                    lang={lang}
-                    text={project.tagline}
-                    as="p"
-                    className="mt-3 text-sm leading-relaxed text-muted"
+                  <ProjectCover
+                    id={project.id}
+                    category={project.category}
+                    className="aspect-[5/3] w-full border-b border-line"
                   />
-                  {project.statusNote ? (
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="flex items-start justify-between gap-3">
+                      <Data
+                        lang={lang}
+                        text={project.category}
+                        as="p"
+                        className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted"
+                      />
+                      <StatusBadge status={project.status} label={m.status[project.status]} />
+                    </div>
+                    <h3 className="mt-5 font-display text-3xl font-medium" lang="en">
+                      {project.name}
+                    </h3>
                     <Data
                       lang={lang}
-                      text={project.statusNote}
+                      text={project.tagline}
                       as="p"
-                      className="mt-4 rounded-xl bg-accent/10 px-3 py-2 text-xs leading-relaxed text-accent"
+                      className="mt-3 text-sm leading-relaxed text-muted"
                     />
-                  ) : null}
-                  <ul className="mt-5 flex flex-wrap gap-2">
-                    {project.stack.slice(0, 4).map((item) => (
-                      <li
-                        key={item}
-                        className="rounded-full border border-line px-2.5 py-1 font-mono text-[10px] text-muted"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                  <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-medium">
-                    {h.readCase}
-                    <IconArrowRight className="h-4 w-4 transition group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
-                  </span>
+                    {project.statusNote ? (
+                      <Data
+                        lang={lang}
+                        text={project.statusNote}
+                        as="p"
+                        className="mt-4 rounded-xl bg-accent/10 px-3 py-2 text-xs leading-relaxed text-accent"
+                      />
+                    ) : null}
+                    <ul className="mt-5 flex flex-wrap gap-2">
+                      {project.stack.slice(0, 4).map((item) => (
+                        <li
+                          key={item}
+                          className="rounded-full border border-line px-2.5 py-1 font-mono text-[10px] text-muted"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                    <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-medium">
+                      {h.readCase}
+                      <IconArrowRight className="h-4 w-4 transition group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
+                    </span>
+                  </div>
                 </Link>
               </li>
             ))}

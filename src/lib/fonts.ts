@@ -1,57 +1,61 @@
 import {
   Amiri,
-  Cormorant_Garamond,
-  JetBrains_Mono,
+  Fraunces,
+  Geist_Mono,
+  Manrope,
   Noto_Sans_Arabic,
   Noto_Sans_Ethiopic,
   Noto_Serif_Ethiopic,
-  Plus_Jakarta_Sans,
 } from 'next/font/google';
 
-/* English (Latin). These three are preloaded, as before. */
-export const display = Cormorant_Garamond({
+/*
+ * The type of the site: Fraunces for headings (a warm, high-contrast serif with a lovely italic),
+ * Manrope for reading, and Geist Mono for small labels and code. All three are variable fonts.
+ * English (Latin) is preloaded.
+ */
+export const display = Fraunces({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
   style: ['normal', 'italic'],
-  variable: '--font-cormorant',
+  axes: ['opsz'],
+  variable: '--font-fraunces',
   display: 'swap',
 });
 
-export const sans = Plus_Jakarta_Sans({
+export const sans = Manrope({
   subsets: ['latin'],
-  variable: '--font-jakarta',
+  variable: '--font-manrope',
   display: 'swap',
 });
 
-export const mono = JetBrains_Mono({
+export const mono = Geist_Mono({
   subsets: ['latin'],
-  variable: '--font-jetbrains',
+  variable: '--font-geist-mono',
   display: 'swap',
 });
 
 /*
- * Extra letters for Turkish and Afaan Oromo (ğ, ş, ı, İ and the like). They are not preloaded,
+ * Extra letters for Turkish and Afaan Oromo. They are not preloaded,
  * so English pages do not pay for them. The browser fetches one only when a page needs its letters.
  */
-const displayExt = Cormorant_Garamond({
+const displayExt = Fraunces({
   subsets: ['latin-ext'],
-  weight: ['400', '500', '600', '700'],
   style: ['normal', 'italic'],
-  variable: '--font-cormorant-ext',
+  axes: ['opsz'],
+  variable: '--font-fraunces-ext',
   display: 'swap',
   preload: false,
 });
 
-const sansExt = Plus_Jakarta_Sans({
+const sansExt = Manrope({
   subsets: ['latin-ext'],
-  variable: '--font-jakarta-ext',
+  variable: '--font-manrope-ext',
   display: 'swap',
   preload: false,
 });
 
-const monoExt = JetBrains_Mono({
+const monoExt = Geist_Mono({
   subsets: ['latin-ext'],
-  variable: '--font-jetbrains-ext',
+  variable: '--font-geist-mono-ext',
   display: 'swap',
   preload: false,
 });

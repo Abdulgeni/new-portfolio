@@ -6,8 +6,9 @@ import { useEffect, useState } from 'react';
 import { stripLocale } from '@/i18n/config';
 import { useI18n } from '@/i18n/I18nProvider';
 import { fill } from '@/i18n/messages/shared';
+import { PALETTE_EVENT } from '@/lib/commands';
 import { CTA_LINK, PRIMARY_NAV, SECONDARY_NAV } from '@/lib/nav';
-import { IconClose, IconMenu, IconSparkle } from './icons';
+import { IconClose, IconMenu, IconSearch, IconSparkle } from './icons';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { PaletteControl } from './PaletteControl';
 
@@ -110,6 +111,15 @@ export function Navbar({ name }: { name: string }) {
               <IconSparkle className="h-4 w-4 text-accent" />
               {wide ? null : t.askAi}
             </Link>
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event(PALETTE_EVENT))}
+              aria-label={messages.fx.openMenu}
+              title={messages.fx.openMenu}
+              className="hidden h-10 w-10 items-center justify-center rounded-full border border-line text-muted transition hover:border-accent/60 hover:text-fg sm:inline-flex"
+            >
+              <IconSearch className="h-4 w-4 text-accent" />
+            </button>
             <PaletteControl />
             <div className="hidden sm:block">
               <LanguageSwitcher variant="menu" />
@@ -161,9 +171,20 @@ export function Navbar({ name }: { name: string }) {
               </li>
             ))}
           </ul>
+          <button
+            type="button"
+            onClick={() => {
+              setOpenFor(null);
+              window.dispatchEvent(new Event(PALETTE_EVENT));
+            }}
+            className="mt-6 flex w-full items-center justify-center gap-2 rounded-full border border-line px-6 py-4 text-sm font-medium text-fg"
+          >
+            <IconSearch className="h-4 w-4 text-accent" />
+            {messages.fx.title}
+          </button>
           <Link
             href={path(CTA_LINK.href)}
-            className="mt-6 flex w-full items-center justify-center rounded-full bg-accent px-6 py-4 text-sm font-semibold text-accent-contrast"
+            className="mt-4 flex w-full items-center justify-center rounded-full bg-accent px-6 py-4 text-sm font-semibold text-accent-contrast"
           >
             {t.hireMe}
           </Link>

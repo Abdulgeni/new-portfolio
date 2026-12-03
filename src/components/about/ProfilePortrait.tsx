@@ -15,14 +15,11 @@ export function ProfilePortrait({
   src,
   alt,
   monogramAlt,
-  note,
 }: {
   name: string;
   src: string | null;
   alt: string;
   monogramAlt: string;
-  /** A short line under the photo, such as saying it was edited with AI. Shown only with a photo. */
-  note?: string;
 }) {
   return (
     <div className="relative mx-auto aspect-[4/5] w-full max-w-sm">
@@ -49,7 +46,6 @@ export function ProfilePortrait({
           </div>
         )}
       </div>
-      {src && note ? <p className="mt-3 text-center text-xs text-muted">{note}</p> : null}
     </div>
   );
 }

@@ -21,13 +21,11 @@ export function ProjectCard({ project }: { project: ProjectCardData }) {
       data-spotlight=""
       className="spotlight group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface/60 backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-accent/50"
     >
-      <div className="h-36 overflow-hidden border-b border-line bg-surface-strong/50">
-        <ProjectCover
-          id={project.id}
-          category={project.category}
-          className="h-full w-full transition duration-700 group-hover:scale-105"
-        />
-      </div>
+      <ProjectCover
+        id={project.id}
+        category={project.category}
+        className="aspect-[5/3] w-full border-b border-line"
+      />
       <div className="flex flex-1 flex-col p-6">
         <div className="flex items-start justify-between gap-3">
           <Shown

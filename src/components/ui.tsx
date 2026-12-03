@@ -41,7 +41,7 @@ const BUTTON_BASE =
 
 const BUTTON_VARIANTS: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent text-accent-contrast shadow-[0_10px_40px_-12px_var(--accent)] hover:-translate-y-0.5 hover:shadow-[0_16px_50px_-10px_var(--accent)]',
+    'btn-shine bg-accent text-accent-contrast shadow-[0_10px_40px_-12px_var(--accent)] hover:-translate-y-0.5 hover:shadow-[0_16px_50px_-10px_var(--accent)]',
   secondary:
     'border border-line bg-surface/60 text-fg backdrop-blur hover:-translate-y-0.5 hover:border-accent/60',
   ghost: 'text-muted hover:text-fg',

@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import '../globals.css';
 import { BackgroundFX } from '@/components/BackgroundFX';
+import { CommandPalette } from '@/components/CommandPalette';
+import { CursorFX } from '@/components/CursorFX';
+import { EasterEggs } from '@/components/EasterEggs';
 import { Footer } from '@/components/Footer';
 import { Navbar } from '@/components/Navbar';
 import { ScrollProgress } from '@/components/ScrollProgress';
@@ -12,10 +15,12 @@ import { clientMessages, getMessages } from '@/i18n/messages';
 import { fontClassNames } from '@/lib/fonts';
 import { siteTitle } from '@/lib/seo';
 import { getSiteData } from '@/lib/site-data';
+import { sortProjects } from '@/lib/work';
 import { buildThemeCss, buildThemeInitScript } from '@/theme/css';
 import { ThemeProvider } from '@/theme/ThemeProvider';
 
 const site = getSiteData();
+const paletteProjects = sortProjects(site.projects).map(({ id, name }) => ({ id, name }));
 const themeCss = buildThemeCss();
 const themeInitScript = buildThemeInitScript();
 
@@ -82,11 +87,19 @@ export default async function RootLayout({ children, params }: LayoutProps) {
             </a>
             <ScrollProgress />
             <BackgroundFX />
+            <CursorFX />
             <Navbar name={site.personalInfo.name} />
             <main id="main" tabIndex={-1}>
               {children}
             </main>
             <Footer lang={lang} />
+            <EasterEggs />
+            <CommandPalette
+              projects={paletteProjects}
+              email={site.contact.email}
+              githubUrl={site.links.github}
+              linkedinUrl={site.links.linkedin}
+            />
           </I18nProvider>
         </ThemeProvider>
       </body>
