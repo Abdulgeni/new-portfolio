@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170" role="img" aria-label="The five color palettes: Obsidian Gold, Emerald Reserve, Sapphire Night, Amethyst Court and Copper Rose">
+<g transform="translate(0 0)"><clipPath id="p0"><rect width="180" height="170" rx="20"/></clipPath>
+<rect width="180" height="170" rx="20" fill="#0A1020"/>
+<g clip-path="url(#p0)"><circle cx="160" cy="14" r="70" fill="#E0B25A" opacity=".22"><animate attributeName="opacity" values=".12;.3;.12" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="20" cy="170" r="60" fill="#4F5BD5" opacity=".25"><animate attributeName="opacity" values=".15;.35;.15" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+<rect x=".5" y=".5" width="179" height="169" rx="19.5" fill="none" stroke="#E0B25A" stroke-opacity=".45"/>
+<circle cx="30" cy="34" r="9" fill="#E0B25A"/><circle cx="54" cy="34" r="9" fill="#4F5BD5"/><circle cx="78" cy="34" r="9" fill="#F3EFE6"/>
+<text x="20" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#F3EFE6">Obsidian Gold</text>
+<text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A3ACC2">Deep navy and</text><text x="20" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A3ACC2">burnished gold</text>
+<rect x="20" y="146" width="140" height="4" rx="2" fill="#111A30"/><rect x="20" y="146" width="40" height="4" rx="2" fill="#E0B25A"><animate attributeName="width" values="40;140;40" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect></g><g transform="translate(205 0)"><clipPath id="p1"><rect width="180" height="170" rx="20"/></clipPath>
+<rect width="180" height="170" rx="20" fill="#06130F"/>
+<g clip-path="url(#p1)"><circle cx="160" cy="14" r="70" fill="#4FD6A0" opacity=".22"><animate attributeName="opacity" values=".12;.3;.12" dur="5s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="20" cy="170" r="60" fill="#2F7DD1" opacity=".25"><animate attributeName="opacity" values=".15;.35;.15" dur="6s" begin="0.4s" repeatCount="indefinite"/></circle></g>
+<rect x=".5" y=".5" width="179" height="169" rx="19.5" fill="none" stroke="#4FD6A0" stroke-opacity=".45"/>
+<circle cx="30" cy="34" r="9" fill="#4FD6A0"/><circle cx="54" cy="34" r="9" fill="#2F7DD1"/><circle cx="78" cy="34" r="9" fill="#EAF5EE"/>
+<text x="20" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#EAF5EE">Emerald Reserve</text>
+<text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9DB8AB">Forest black</text><text x="20" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9DB8AB">and mint</text>
+<rect x="20" y="146" width="140" height="4" rx="2" fill="#0C201A"/><rect x="20" y="146" width="40" height="4" rx="2" fill="#4FD6A0"><animate attributeName="width" values="40;140;40" dur="6s" begin="0.7s" repeatCount="indefinite"/></rect></g><g transform="translate(410 0)"><clipPath id="p2"><rect width="180" height="170" rx="20"/></clipPath>
+<rect width="180" height="170" rx="20" fill="#060D1F"/>
+<g clip-path="url(#p2)"><circle cx="160" cy="14" r="70" fill="#6AA8FF" opacity=".22"><animate attributeName="opacity" values=".12;.3;.12" dur="5s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="20" cy="170" r="60" fill="#8B5CF6" opacity=".25"><animate attributeName="opacity" values=".15;.35;.15" dur="6s" begin="0.8s" repeatCount="indefinite"/></circle></g>
+<rect x=".5" y=".5" width="179" height="169" rx="19.5" fill="none" stroke="#6AA8FF" stroke-opacity=".45"/>
+<circle cx="30" cy="34" r="9" fill="#6AA8FF"/><circle cx="54" cy="34" r="9" fill="#8B5CF6"/><circle cx="78" cy="34" r="9" fill="#EAF0FF"/>
+<text x="20" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#EAF0FF">Sapphire Night</text>
+<text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9CABCB">Midnight</text><text x="20" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#9CABCB">blue and sky</text>
+<rect x="20" y="146" width="140" height="4" rx="2" fill="#0D1A38"/><rect x="20" y="146" width="40" height="4" rx="2" fill="#6AA8FF"><animate attributeName="width" values="40;140;40" dur="6s" begin="1.4s" repeatCount="indefinite"/></rect></g><g transform="translate(615 0)"><clipPath id="p3"><rect width="180" height="170" rx="20"/></clipPath>
+<rect width="180" height="170" rx="20" fill="#0F0A1F"/>
+<g clip-path="url(#p3)"><circle cx="160" cy="14" r="70" fill="#B794F6" opacity=".22"><animate attributeName="opacity" values=".12;.3;.12" dur="5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle><circle cx="20" cy="170" r="60" fill="#F472B6" opacity=".25"><animate attributeName="opacity" values=".15;.35;.15" dur="6s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle></g>
+<rect x=".5" y=".5" width="179" height="169" rx="19.5" fill="none" stroke="#B794F6" stroke-opacity=".45"/>
+<circle cx="30" cy="34" r="9" fill="#B794F6"/><circle cx="54" cy="34" r="9" fill="#F472B6"/><circle cx="78" cy="34" r="9" fill="#F2ECFF"/>
+<text x="20" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#F2ECFF">Amethyst Court</text>
+<text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#B0A4D0">Violet dusk</text><text x="20" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#B0A4D0">and lilac</text>
+<rect x="20" y="146" width="140" height="4" rx="2" fill="#1A1236"/><rect x="20" y="146" width="40" height="4" rx="2" fill="#B794F6"><animate attributeName="width" values="40;140;40" dur="6s" begin="2.0999999999999996s" repeatCount="indefinite"/></rect></g><g transform="translate(820 0)"><clipPath id="p4"><rect width="180" height="170" rx="20"/></clipPath>
+<rect width="180" height="170" rx="20" fill="#160B0B"/>
+<g clip-path="url(#p4)"><circle cx="160" cy="14" r="70" fill="#F0A07A" opacity=".22"><animate attributeName="opacity" values=".12;.3;.12" dur="5s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="20" cy="170" r="60" fill="#E879A8" opacity=".25"><animate attributeName="opacity" values=".15;.35;.15" dur="6s" begin="1.6s" repeatCount="indefinite"/></circle></g>
+<rect x=".5" y=".5" width="179" height="169" rx="19.5" fill="none" stroke="#F0A07A" stroke-opacity=".45"/>
+<circle cx="30" cy="34" r="9" fill="#F0A07A"/><circle cx="54" cy="34" r="9" fill="#E879A8"/><circle cx="78" cy="34" r="9" fill="#FAEFE9"/>
+<text x="20" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#FAEFE9">Copper Rose</text>
+<text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C4A69C">Ember brown</text><text x="20" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C4A69C">and copper</text>
+<rect x="20" y="146" width="140" height="4" rx="2" fill="#241313"/><rect x="20" y="146" width="40" height="4" rx="2" fill="#F0A07A"><animate attributeName="width" values="40;140;40" dur="6s" begin="2.8s" repeatCount="indefinite"/></rect></g>
+</svg>

@@ -7,6 +7,7 @@ import { LOCALES } from '../i18n/config';
 import {
   absoluteUrl,
   languageAlternates,
+  manifestConfig,
   pageMetadata,
   personJsonLd,
   robotsConfig,
@@ -152,4 +153,12 @@ test('with every language on, the sitemap lists each page once per language and 
   assert.equal(languages.en, 'https://abdulgeni-abdulaziz.vercel.app/');
   assert.equal(languages.ar, 'https://abdulgeni-abdulaziz.vercel.app/ar');
   assert.equal(languages['x-default'], 'https://abdulgeni-abdulaziz.vercel.app/');
+});
+
+test('the web app manifest names the site and points at its icon', () => {
+  const manifest = manifestConfig(site());
+  assert.equal(manifest.name, 'Abdulgeni Abdulaziz | Full Stack AI Engineer');
+  assert.equal(manifest.short_name, 'Abdulgeni');
+  assert.equal(manifest.start_url, '/');
+  assert.equal(manifest.icons?.[0]?.src, '/icon.svg');
 });

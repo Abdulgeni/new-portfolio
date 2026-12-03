@@ -136,3 +136,17 @@ export function websiteJsonLd(site: SiteData): Record<string, unknown> {
     url: site.links.portfolio,
   };
 }
+
+/** The web app manifest: the name and colors used when the site is added to a phone's home screen. */
+export function manifestConfig(site: SiteData): MetadataRoute.Manifest {
+  return {
+    name: site.seo.title,
+    short_name: site.personalInfo.name.split(' ')[0],
+    description: site.seo.description,
+    start_url: '/',
+    display: 'standalone',
+    background_color: '#0A1020',
+    theme_color: '#0A1020',
+    icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml' }],
+  };
+}

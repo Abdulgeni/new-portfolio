@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="50 public repositories, 10 live deployments, 24 projects showcased, 5 built-in languages, 260 automated tests">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0B25A" stop-opacity=".55"/><stop offset="1" stop-color="#4F5BD5" stop-opacity=".35"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DC95"/><stop offset="1" stop-color="#C98F2E"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g transform="translate(0 0)"><rect x=".5" y=".5" width="179" height="149" rx="20" fill="#0E1630" stroke="url(#b)"/>
+<rect x="72.0" y="0" width="36" height="3" rx="1.5" fill="#E0B25A"><animate attributeName="width" values="36;96;36" dur="4s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="x" values="72.0;42.0;72.0" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="90.0" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="url(#g)">50</text>
+<text x="90.0" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A3ACC2">public repositories</text>
+<rect x="-90" y="0" width="60" height="150" fill="url(#s)" clip-path="url(#k0)"><animate attributeName="x" values="-90;270" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
+<clipPath id="k0"><rect width="180" height="150" rx="20"/></clipPath></g><g transform="translate(205 0)"><rect x=".5" y=".5" width="179" height="149" rx="20" fill="#0E1630" stroke="url(#b)"/>
+<rect x="72.0" y="0" width="36" height="3" rx="1.5" fill="#E0B25A"><animate attributeName="width" values="36;96;36" dur="4s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="x" values="72.0;42.0;72.0" dur="4s" begin="0.5s" repeatCount="indefinite"/></rect>
+<text x="90.0" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="url(#g)">10</text>
+<text x="90.0" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A3ACC2">live deployments</text>
+<rect x="-90" y="0" width="60" height="150" fill="url(#s)" clip-path="url(#k1)"><animate attributeName="x" values="-90;270" dur="6s" begin="0.8s" repeatCount="indefinite"/></rect>
+<clipPath id="k1"><rect width="180" height="150" rx="20"/></clipPath></g><g transform="translate(410 0)"><rect x=".5" y=".5" width="179" height="149" rx="20" fill="#0E1630" stroke="url(#b)"/>
+<rect x="72.0" y="0" width="36" height="3" rx="1.5" fill="#E0B25A"><animate attributeName="width" values="36;96;36" dur="4s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="x" values="72.0;42.0;72.0" dur="4s" begin="1.0s" repeatCount="indefinite"/></rect>
+<text x="90.0" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="url(#g)">24</text>
+<text x="90.0" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A3ACC2">projects showcased</text>
+<rect x="-90" y="0" width="60" height="150" fill="url(#s)" clip-path="url(#k2)"><animate attributeName="x" values="-90;270" dur="6s" begin="1.6s" repeatCount="indefinite"/></rect>
+<clipPath id="k2"><rect width="180" height="150" rx="20"/></clipPath></g><g transform="translate(615 0)"><rect x=".5" y=".5" width="179" height="149" rx="20" fill="#0E1630" stroke="url(#b)"/>
+<rect x="72.0" y="0" width="36" height="3" rx="1.5" fill="#E0B25A"><animate attributeName="width" values="36;96;36" dur="4s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="x" values="72.0;42.0;72.0" dur="4s" begin="1.5s" repeatCount="indefinite"/></rect>
+<text x="90.0" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="url(#g)">5</text>
+<text x="90.0" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A3ACC2">languages built in</text>
+<rect x="-90" y="0" width="60" height="150" fill="url(#s)" clip-path="url(#k3)"><animate attributeName="x" values="-90;270" dur="6s" begin="2.4000000000000004s" repeatCount="indefinite"/></rect>
+<clipPath id="k3"><rect width="180" height="150" rx="20"/></clipPath></g><g transform="translate(820 0)"><rect x=".5" y=".5" width="179" height="149" rx="20" fill="#0E1630" stroke="url(#b)"/>
+<rect x="72.0" y="0" width="36" height="3" rx="1.5" fill="#E0B25A"><animate attributeName="width" values="36;96;36" dur="4s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="x" values="72.0;42.0;72.0" dur="4s" begin="2.0s" repeatCount="indefinite"/></rect>
+<text x="90.0" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="url(#g)">260</text>
+<text x="90.0" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A3ACC2">automated tests</text>
+<rect x="-90" y="0" width="60" height="150" fill="url(#s)" clip-path="url(#k4)"><animate attributeName="x" values="-90;270" dur="6s" begin="3.2s" repeatCount="indefinite"/></rect>
+<clipPath id="k4"><rect width="180" height="150" rx="20"/></clipPath></g>
+</svg>
