@@ -56,6 +56,7 @@ export async function handleAsk(request: Request, deps: AskDeps): Promise<Respon
   const result = await askGemini({
     apiKey: deps.env.GEMINI_API_KEY as string,
     model: deps.env.GEMINI_MODEL as string,
+    fallbackModel: deps.env.GEMINI_FALLBACK_MODEL || undefined,
     system: buildSystemPrompt(deps.site, context, lang),
     maxOutputTokens: maxTokensFor(lang, checked.question),
     question: `Visitor question: """${checked.question}"""`,

@@ -200,6 +200,7 @@ Real values go in `.env.local` and in Vercel. Never commit them.
 | Variable | Needed for | If it is missing |
 | --- | --- | --- |
 | `GEMINI_API_KEY` and `GEMINI_MODEL` | The /ask assistant | The assistant says it is not configured |
+| `GEMINI_FALLBACK_MODEL` | A second model to try when the main one is busy | Only the main model is used |
 | `ASK_DAILY_CAP` | Site-wide daily limit on questions | Defaults to 300 |
 | `RESEND_API_KEY` | The contact form | The form says it is not configured |
 | `CONTACT_FROM_EMAIL` | The sender shown on contact emails | Uses `Portfolio Inquiry <onboarding@resend.dev>` |

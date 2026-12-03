@@ -59,10 +59,50 @@ test('askGemini rejects an unsafe model name before any request is made', async 
 });
 
 test('askGemini maps every failure to a plain reason', async () => {
-  assert.deepEqual(await askGemini({ ...gem, fetchImpl: fake({ ok: false, status: 429 } as Response) }), { ok: false, reason: 'http' });
+  assert.deepEqual(await askGemini({ ...gem, retryDelaysMs: [], fetchImpl: fake({ ok: false, status: 429 } as Response) }), { ok: false, reason: 'http' });
   assert.deepEqual(await askGemini({ ...gem, fetchImpl: fake({ ok: true, json: async () => ({ promptFeedback: { blockReason: 'SAFETY' } }) } as Response) }), { ok: false, reason: 'blocked' });
   assert.deepEqual(await askGemini({ ...gem, fetchImpl: fake({ ok: true, json: async () => ({ candidates: [] }) } as Response) }), { ok: false, reason: 'empty' });
   assert.deepEqual(await askGemini({ ...gem, fetchImpl: fake({ ok: true, json: async () => ({ candidates: [{ content: { parts: [{ text: '   ' }] } }] }) } as Response) }), { ok: false, reason: 'empty' });
   assert.deepEqual(await askGemini({ ...gem, fetchImpl: fake(new Error('offline')) }), { ok: false, reason: 'network' });
   assert.deepEqual(await askGemini({ ...gem, fetchImpl: fake({ ok: true, json: async () => { throw new Error('bad json'); } } as unknown as Response) }), { ok: false, reason: 'network' });
+});
+
+function sequence(replies: unknown[]): { urls: string[]; fetchImpl: typeof fetch } {
+  const urls: string[] = [];
+  const fetchImpl = (async (url: string) => {
+    urls.push(url);
+    return replies[Math.min(urls.length - 1, replies.length - 1)] as Response;
+  }) as unknown as typeof fetch;
+  return { urls, fetchImpl };
+}
+const busy = { ok: false, status: 503 } as Response;
+const answered = { ok: true, json: async () => ({ candidates: [{ content: { parts: [{ text: 'Hi there' }] } }] }) } as Response;
+
+test('askGemini tries again when Google is busy, then succeeds', async () => {
+  const { urls, fetchImpl } = sequence([busy, answered]);
+  assert.deepEqual(await askGemini({ ...gem, retryDelaysMs: [0, 0], fetchImpl }), { ok: true, text: 'Hi there' });
+  assert.equal(urls.length, 2);
+});
+
+test('askGemini gives up after its retries and reports a plain reason', async () => {
+  const { urls, fetchImpl } = sequence([busy]);
+  assert.deepEqual(await askGemini({ ...gem, retryDelaysMs: [0, 0], fetchImpl }), { ok: false, reason: 'http' });
+  assert.equal(urls.length, 3);
+});
+
+test('askGemini moves to the fallback model after the first failure', async () => {
+  const { urls, fetchImpl } = sequence([busy, answered]);
+  const result = await askGemini({ ...gem, fallbackModel: 'backup-model-2', retryDelaysMs: [0, 0], fetchImpl });
+  assert.deepEqual(result, { ok: true, text: 'Hi there' });
+  assert.ok(urls[0].includes('/some-model-1.0:'));
+  assert.ok(urls[1].includes('/backup-model-2:'));
+});
+
+test('askGemini does not retry errors that a retry cannot fix, and ignores an unsafe fallback name', async () => {
+  const bad = sequence([{ ok: false, status: 400 } as Response]);
+  assert.deepEqual(await askGemini({ ...gem, retryDelaysMs: [0, 0], fetchImpl: bad.fetchImpl }), { ok: false, reason: 'http' });
+  assert.equal(bad.urls.length, 1);
+  const unsafe = sequence([busy, answered]);
+  await askGemini({ ...gem, fallbackModel: '../x', retryDelaysMs: [0], fetchImpl: unsafe.fetchImpl });
+  assert.ok(unsafe.urls[1].includes('/some-model-1.0:'));
 });
