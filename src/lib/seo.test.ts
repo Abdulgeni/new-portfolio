@@ -25,8 +25,8 @@ const NOW = new Date('2026-12-01T00:00:00Z');
 
 test('addresses are absolute and use the real domain', () => {
   const s = site();
-  assert.equal(absoluteUrl(s, '/work'), 'https://abdulgeni-abdulaziz.vercel.app/work');
-  assert.equal(absoluteUrl(s, '/'), 'https://abdulgeni-abdulaziz.vercel.app/');
+  assert.equal(absoluteUrl(s, '/work'), 'https://abdulgeni.vercel.app/work');
+  assert.equal(absoluteUrl(s, '/'), 'https://abdulgeni.vercel.app/');
 });
 
 test('page metadata has a canonical link, a share title and a card for every page', () => {
@@ -48,8 +48,8 @@ test('the sitemap lists every page in the menu and every case study, once, on th
   const urls = entries.map((e) => e.url);
   assert.equal(new Set(urls).size, urls.length, 'no duplicates');
   assert.equal(entries.length, staticPaths().length + s.projects.length);
-  for (const url of urls) assert.ok(url.startsWith('https://abdulgeni-abdulaziz.vercel.app/'), url);
-  for (const p of s.projects) assert.ok(urls.includes(`https://abdulgeni-abdulaziz.vercel.app/work/${p.id}`), p.id);
+  for (const url of urls) assert.ok(url.startsWith('https://abdulgeni.vercel.app/'), url);
+  for (const p of s.projects) assert.ok(urls.includes(`https://abdulgeni.vercel.app/work/${p.id}`), p.id);
   for (const e of entries) assert.ok(e.priority! > 0 && e.priority! <= 1);
   assert.equal(entries[0].priority, 1, 'the home page comes first');
   assert.ok(!urls.some((u) => /\/api\/|opengraph-image/.test(u)));
@@ -68,7 +68,7 @@ test('every real page in the app folder is in the sitemap, so a new page cannot 
 
 test('robots lets everyone in, keeps the API out and points at the sitemap', () => {
   const r = robotsConfig(site());
-  assert.equal(r.sitemap, 'https://abdulgeni-abdulaziz.vercel.app/sitemap.xml');
+  assert.equal(r.sitemap, 'https://abdulgeni.vercel.app/sitemap.xml');
   const rule = (r.rules as Array<{ userAgent: string; allow: string; disallow: string[] }>)[0];
   assert.equal(rule.userAgent, '*');
   assert.equal(rule.allow, '/');
@@ -144,15 +144,15 @@ test('with every language on, the sitemap lists each page once per language and 
   const urls = entries.map((e) => e.url);
   assert.equal(entries.length, LOCALES.length * (staticPaths().length + s.projects.length));
   assert.equal(new Set(urls).size, urls.length, 'no duplicates');
-  assert.ok(urls.includes('https://abdulgeni-abdulaziz.vercel.app/'));
-  assert.ok(urls.includes('https://abdulgeni-abdulaziz.vercel.app/ar'));
-  assert.ok(urls.includes('https://abdulgeni-abdulaziz.vercel.app/om/work/lumen'));
+  assert.ok(urls.includes('https://abdulgeni.vercel.app/'));
+  assert.ok(urls.includes('https://abdulgeni.vercel.app/ar'));
+  assert.ok(urls.includes('https://abdulgeni.vercel.app/om/work/lumen'));
   assert.ok(!urls.some((u) => /\/en(\/|$)/.test(u)), 'English has no /en address');
-  const home = entries.find((e) => e.url === 'https://abdulgeni-abdulaziz.vercel.app/ar');
+  const home = entries.find((e) => e.url === 'https://abdulgeni.vercel.app/ar');
   const languages = (home!.alternates as { languages: Record<string, string> }).languages;
-  assert.equal(languages.en, 'https://abdulgeni-abdulaziz.vercel.app/');
-  assert.equal(languages.ar, 'https://abdulgeni-abdulaziz.vercel.app/ar');
-  assert.equal(languages['x-default'], 'https://abdulgeni-abdulaziz.vercel.app/');
+  assert.equal(languages.en, 'https://abdulgeni.vercel.app/');
+  assert.equal(languages.ar, 'https://abdulgeni.vercel.app/ar');
+  assert.equal(languages['x-default'], 'https://abdulgeni.vercel.app/');
 });
 
 test('the web app manifest names the site and points at its icon', () => {
