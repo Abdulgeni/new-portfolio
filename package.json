@@ -2,6 +2,10 @@
   "name": "abdulgeni-portfolio",
   "version": "1.0.0",
   "private": true,
+  "author": { "name": "Abdulgeni Abdulaziz", "url": "https://abdulgeni-abdulaziz.me" },
+  "license": "UNLICENSED",
+  "homepage": "https://abdulgeni-abdulaziz.me",
+  "repository": { "type": "git", "url": "git+https://github.com/Abdulgeni/new-portfolio.git" },
   "engines": {
     "node": ">=20.9.0"
   },

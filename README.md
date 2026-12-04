@@ -23,6 +23,8 @@
 
 ## The idea
 
+**Designed and built by Abdulgeni Abdulaziz** in Addis Ababa.
+
 This is the source of my portfolio. I wanted a site that does more than list projects: one you can *feel* the engineering in. It turns a dotted globe above Addis Ababa, answers questions about my work through an AI assistant, changes its whole palette while you read, and still scores on the boring things that matter: tested code, strict types, honest numbers and fast pages.
 
 Everything on the site comes from one validated data file, so what you read in the browser, in the search results and in the AI's answers is the same set of facts.
@@ -247,7 +249,7 @@ The suite covers the pieces that must not quietly break: content validation, san
 
 ## License
 
-&#169; 2026 Abdulgeni Abdulaziz. All rights reserved. No open-source license is applied to this code, so please ask before reusing it.
+&#169; 2026 Abdulgeni Abdulaziz. All rights reserved. No open-source license is applied to this code, so please ask before reusing it. See [LICENSE](LICENSE).
 
 <br>
 
