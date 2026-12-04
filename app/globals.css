@@ -1023,6 +1023,11 @@ html[data-mode="day"] .fx-pointer {
 }
 
 .gold-text {
+  /* Gradient text is only painted inside its own box, and an italic letter leans out of it. Extra room on both sides keeps the whole letter, and the matching negative margin leaves the layout where it was. */
+  padding-inline: 0.12em;
+  margin-inline: -0.12em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
   background: linear-gradient(100deg, var(--accent) 0%, var(--fg) 55%, var(--accent) 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
