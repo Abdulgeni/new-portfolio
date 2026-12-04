@@ -9,3 +9,6 @@ coverage/
 next-env.d.ts
 .env*
 !.env.example
+
+# Work-in-progress translations written by npm run content:check
+content-todo.json

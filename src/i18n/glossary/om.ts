@@ -266,7 +266,7 @@ export const om: Glossary = {
     'Piipilaayinichi kuusaa ofii keessatti taateewwan dhugaa lama qabate (furtuun CA seenaa git keessatti dhangala’e fi faayilii qorannoo dhangala’e). Furtuu sana jijjiireen, fooyyessa jalqabaa guutuu hin taane galmeessee jira.',
   'Do not trust a vulnerability feed blindly; re-verify applicability locally.':
     'Madda dadhabina (vulnerability feed) ija cufatee hin amani; fayyadamummaa isaa naannoo keessatti irra deebiin mirkaneessi.',
-'An earlier version of this product was a prototype whose security was unsound, so quotas, URL fetching and payments could not be trusted.':
+  'An earlier version of this product was a prototype whose security was unsound, so quotas, URL fetching and payments could not be trusted.':
     'Gosti oomishaa kanaa duraanii piroototaayipii nageenyi isaa sirrii hin taane ture; kanaaf kuusaan (quota), fiduun URL fi kaffaltiin amanamuu hin dandeenye.',
   'Rebuilt from scratch. Atomic quota metering, SSRF-hardened URL fetching, idempotent Stripe webhooks and a cleanup cron. Summaries from text, URL, PDF and DOCX in three modes (Executive Brief, Key Points, Deep Dive) and 20 output languages, with streaming and cancel. Free, Pro and Team plans with Stripe Checkout and Customer Portal.':
     'Jalqaba irraa deebi’ee ijaarame. Safartuu kuusaa atomic, fiduu URL SSRF irraa eegame, webhook Stripe idempotent fi cron qulqulleessuu. Cuunfaa barreeffama, URL, PDF fi DOCX irraa haalota sadiin (Gabaabbii Raawwachiisaa, Qabxiilee Ijoo, Gadi Fageenyaan) fi afaanota bu’aa 20 tiin, yaa’insaa fi dhaabuu waliin. Karoora Bilisaa, Pro fi Team Stripe Checkout fi Customer Portal waliin.',

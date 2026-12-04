@@ -263,7 +263,7 @@ export const am: Glossary = {
     'ፓይፕላይኑ በራሱ ማከማቻ ውስጥ ሁለት እውነተኛ ክስተቶችን ያዘ (በgit ታሪክ ውስጥ የተለቀቀ የCA ቁልፍ እና የተለቀቀ የምርመራ ፋይል)። ቁልፉን ቀይሬ ያልተሟላውን የመጀመሪያ ማስተካከያ መዝግቤያለሁ።',
   'Do not trust a vulnerability feed blindly; re-verify applicability locally.':
     'የተጋላጭነት ምግብን በዕውር አትመኑ፤ ተፈጻሚነቱን በአካባቢ ደረጃ እንደገና ያረጋግጡ።',
-'An earlier version of this product was a prototype whose security was unsound, so quotas, URL fetching and payments could not be trusted.':
+  'An earlier version of this product was a prototype whose security was unsound, so quotas, URL fetching and payments could not be trusted.':
     'የዚህ ምርት ቀደምት ስሪት ደህንነቱ ያልተጠናከረ ፕሮቶታይፕ ነበር፤ ስለዚህ ኮታዎች፣ የURL ማምጣትና ክፍያዎች ሊታመኑ አይችሉም ነበር።',
   'Rebuilt from scratch. Atomic quota metering, SSRF-hardened URL fetching, idempotent Stripe webhooks and a cleanup cron. Summaries from text, URL, PDF and DOCX in three modes (Executive Brief, Key Points, Deep Dive) and 20 output languages, with streaming and cancel. Free, Pro and Team plans with Stripe Checkout and Customer Portal.':
     'ከባዶ እንደገና ተገንብቷል። አቶሚክ የኮታ መለካት፣ ከSSRF የተጠናከረ የURL ማምጣት፣ ደግመው የማይደገሙ (idempotent) የStripe ዌብሁኮች እና የጽዳት cron። ከጽሑፍ፣ ከURL፣ ከPDF እና ከDOCX በሦስት ሁነታዎች (የአስፈጻሚ አጭር መግለጫ፣ ቁልፍ ነጥቦች፣ ጥልቅ ዳሰሳ) እና በ20 የውጤት ቋንቋዎች ማጠቃለያዎች፣ በስትሪሚንግና በመሰረዝ ችሎታ። ነፃ፣ Pro እና Team ዕቅዶች ከStripe Checkout እና Customer Portal ጋር።',

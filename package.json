@@ -15,6 +15,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "node scripts/test.mjs",
+    "content:check": "node --import tsx scripts/content.mjs check",
+    "content:fix": "node --import tsx scripts/content.mjs fix",
+    "content:counts": "node --import tsx scripts/content.mjs counts",
     "verify": "npm run typecheck && npm run lint && npm test && npm run build",
     "lint": "eslint ."
   },

@@ -214,6 +214,8 @@ Real values go in `.env.local` and in Vercel. Never commit them.
 
 Everything lives in **`src/data/me.json`**: projects, experience, skills, links, counts and SEO text. It is validated by `src/lib/schema.ts`, so a typo fails the build instead of reaching visitors.
 
+**To update the site, follow [docs/UPDATING.md](docs/UPDATING.md).** `npm run content:check` says what needs translating, and `npm run content:counts -- --repos N --live N` updates the numbers for you.
+
 - **Counts.** `verifiedCounts` holds the numbers shown on the home page. Sentences use `{{publicRepos}}` and `{{liveDeployments}}` so a number is written once.
 - **Translations.** Translated data text is keyed by the exact English sentence in `src/i18n/glossary/`. When you change an English sentence, change the same key in each glossary. Until you do, that language shows the English text, never a stale translation.
 - **Project covers.** Each project maps to an animated scene in `src/lib/cover.ts`. New projects fall back to a scene for their category.
